@@ -1,0 +1,75 @@
+{
+  "Tomato Bacterial Spot": {
+    "precision": 0.9490445859872612,
+    "recall": 0.93125,
+    "f1-score": 0.9400630914826499,
+    "support": 320.0
+  },
+  "Tomato Early Blight": {
+    "precision": 0.8461538461538461,
+    "recall": 0.8066666666666666,
+    "f1-score": 0.825938566552901,
+    "support": 150.0
+  },
+  "Tomato Late Blight": {
+    "precision": 0.9911894273127754,
+    "recall": 0.7867132867132867,
+    "f1-score": 0.8771929824561403,
+    "support": 286.0
+  },
+  "Tomato Leaf Mold": {
+    "precision": 0.8263473053892215,
+    "recall": 0.965034965034965,
+    "f1-score": 0.8903225806451613,
+    "support": 143.0
+  },
+  "Tomato Septoria Leaf Spot": {
+    "precision": 0.8585526315789473,
+    "recall": 0.981203007518797,
+    "f1-score": 0.9157894736842105,
+    "support": 266.0
+  },
+  "Tomato Spider Mites (Two-Spotted Spider Mite)": {
+    "precision": 0.9612068965517241,
+    "recall": 0.892,
+    "f1-score": 0.9253112033195021,
+    "support": 250.0
+  },
+  "Tomato Target Spot": {
+    "precision": 0.9150943396226415,
+    "recall": 0.919431279620853,
+    "f1-score": 0.91725768321513,
+    "support": 211.0
+  },
+  "Tomato Yellow Leaf Curl Virus (TYLCV)": {
+    "precision": 0.9536817102137767,
+    "recall": 0.9987562189054726,
+    "f1-score": 0.9756986634264885,
+    "support": 804.0
+  },
+  "Tomato Mosaic Virus (ToMV)": {
+    "precision": 1.0,
+    "recall": 0.8596491228070176,
+    "f1-score": 0.9245283018867925,
+    "support": 57.0
+  },
+  "Tomato Healthy": {
+    "precision": 0.9957264957264957,
+    "recall": 0.9831223628691983,
+    "f1-score": 0.9893842887473461,
+    "support": 237.0
+  },
+  "accuracy": 0.934287812041116,
+  "macro avg": {
+    "precision": 0.9296997238536691,
+    "recall": 0.9123826910136256,
+    "f1-score": 0.9181486835416323,
+    "support": 2724.0
+  },
+  "weighted avg": {
+    "precision": 0.937508843472275,
+    "recall": 0.934287812041116,
+    "f1-score": 0.9335599791835278,
+    "support": 2724.0
+  }
+}

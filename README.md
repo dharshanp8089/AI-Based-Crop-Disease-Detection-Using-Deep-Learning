@@ -1,244 +1,265 @@
-# 🌱 AI-Based Crop Disease Detection Using Deep Learning
+# AI-Based Crop Disease Detection Using Deep Learning
 
-## 📌 Project Overview
-
-AI-Based Crop Disease Detection Using Deep Learning is an Artificial Intelligence and Machine Learning project designed to identify crop diseases from images of plant leaves.
-
-The system uses a Convolutional Neural Network (CNN) to analyse uploaded leaf images and predict the most likely disease category.
-
-The main objective is to help farmers identify possible crop diseases at an early stage and provide basic disease information and preventive recommendations.
-
-## 🎯 Problem Statement
-
-Crop diseases are one of the major challenges in agriculture. Farmers may find it difficult to identify diseases at an early stage through visual inspection alone.
-
-Manual identification can take time and may require consultation with agricultural experts.
-
-Therefore, an AI-based solution is proposed to analyse crop leaf images and identify possible diseases automatically.
-
-## 💡 Proposed Solution
-
-This project develops a deep learning-based crop disease detection system.
-
-Users can upload a photograph of a crop leaf through a simple web application. The trained CNN model processes the image and predicts the most likely disease.
-
-The application displays:
-- Predicted crop disease
-- Prediction confidence score
-- Basic disease information
-- Preventive recommendations
-
-## 🌾 Real-World Example
-
-Suppose a farmer notices brown spots on tomato plant leaves.
-
-The farmer opens the application and uploads a photograph of the affected leaf.
-
-The CNN model analyses the image and may predict **Tomato Early Blight**.
-
-The application then displays the predicted disease, confidence score and basic preventive guidance.
-
-This helps the farmer understand the possible problem and seek appropriate agricultural advice.
-
-## 🎯 Project Objectives
-
-1. Develop an AI-based crop disease detection system.
-2. Identify crop diseases using leaf images.
-3. Apply CNN-based deep learning for image classification.
-4. Display disease predictions with confidence scores.
-5. Provide basic disease information and preventive recommendations.
-6. Develop a user-friendly web application.
-7. Evaluate the model using standard classification metrics.
-
-## 🧠 Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| TensorFlow / Keras | Deep learning model development |
-| CNN | Crop disease image classification |
-| OpenCV | Image processing |
-| NumPy | Numerical operations |
-| Pandas | Dataset handling |
-| Matplotlib | Data visualization |
-| Scikit-learn | Model evaluation |
-| Streamlit | Web application development |
-
-## 📂 Dataset
-
-The project will initially use the PlantVillage dataset, which contains labelled images of healthy and diseased plant leaves.
-
-Dataset reference:
-
-https://github.com/spMohanty/PlantVillage-Dataset
-
-Initial implementation will focus on tomato leaf diseases.
-
-The dataset will be organized into separate disease categories for model training and evaluation.
-
-**Important:** Dataset images and their labels must be split into training, validation and testing sets without overlap.
-
-## ⚙️ Project Workflow
-
-1. Dataset collection
-2. Image preprocessing
-3. Data augmentation
-4. Training and validation split
-5. CNN model development
-6. Model training
-7. Model evaluation
-8. Disease prediction
-9. Streamlit application development
-
-## 🏗️ Project Modules
-
-### Module 1: Dataset Collection
-Collect healthy and diseased crop leaf images from a public dataset.
-
-### Module 2: Image Preprocessing
-Resize images, normalize pixel values and prepare images for training.
-
-### Module 3: CNN Model Development
-Build and train a Convolutional Neural Network to identify disease patterns.
-
-### Module 4: Model Evaluation
-Evaluate the trained model using accuracy, precision, recall, F1-score and confusion matrix.
-
-### Module 5: Disease Prediction
-Accept a new leaf image and predict its most likely disease category.
-
-### Module 6: Web Application
-Build a Streamlit interface for image upload and displaying prediction results.
-
-### Module 7: Disease Information
-Display basic information and preventive recommendations for the predicted disease.
-
-## 📊 Model Evaluation
-
-The model will be evaluated using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-
-Actual evaluation results will be added after model training and testing.
-
-## 🚀 Installation and Execution
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/AI-Based-Crop-Disease-Detection.git
-```
-
-### 2. Navigate to the project folder
-
-```bash
-cd AI-Based-Crop-Disease-Detection
-```
-
-### 3. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate the environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-### 5. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 6. Prepare the dataset
-
-Download the PlantVillage dataset and organize it according to the folder structure expected by the training script.
-
-### 7. Train the model
-
-```bash
-python src/train_model.py
-```
-
-### 8. Evaluate the model
-
-```bash
-python src/evaluate_model.py
-```
-
-### 9. Run the web application
-
-```bash
-streamlit run app.py
-```
-
-## 📸 Application Features
-
-- Upload crop leaf images
-- Automatic disease prediction
-- Confidence score display
-- Disease information
-- Preventive recommendations
-- User-friendly interface
-
-## 🔬 Expected Outcome
-
-The expected outcome is a working web application that identifies selected crop leaf diseases from uploaded images using a trained deep learning model.
-
-The application aims to support early disease identification and improve access to basic crop disease information.
-
-## ⚠️ Limitations
-
-- Initial implementation focuses on selected crop diseases.
-- Prediction quality depends on dataset quality and image conditions.
-- Laboratory dataset performance may differ from real-world field performance.
-- The prediction is not a substitute for professional agricultural diagnosis.
-
-## 🔮 Future Enhancements
-
-- Support for multiple crops such as rice, potato and chilli.
-- Collect and train using real-world farm images.
-- Add multilingual support for farmers.
-- Develop an Android mobile application.
-- Add weather and environmental information.
-- Integrate expert-verified disease management recommendations.
-- Explore explainable AI techniques such as Grad-CAM.
-
-## 👨‍💻 Project Information
-
-**Project Title:** AI-Based Crop Disease Detection Using Deep Learning
-
-**Domain:** Artificial Intelligence and Machine Learning
-
-**Programming Language:** Python
-
-**Model:** Convolutional Neural Network (CNN)
-
-**Application:** Streamlit
-
-**Project Type:** Academic Mini Project
-
-## 📚 References
-
-1. PlantVillage Dataset: https://github.com/spMohanty/PlantVillage-Dataset
-2. Mohanty et al. (2016), Using Deep Learning for Image-Based Plant Disease Detection: https://doi.org/10.3389/fpls.2016.01419
-3. TensorFlow Documentation: https://www.tensorflow.org/
-4. Streamlit Documentation: https://docs.streamlit.io/
-
-## 📄 License
-
-This project is intended for educational and research purposes. Dataset usage must follow the applicable dataset license and attribution requirements.
+An end-to-end computer vision and deep learning web application that screens tomato leaf photographs for **10 plant health categories** (healthy foliage and 9 common diseases/pests) using **MobileNetV2 transfer learning**, **TensorFlow/Keras**, **SQLite**, and **Streamlit**.
 
 ---
 
-**AI-Based Crop Disease Detection Using Deep Learning**  
-*Using Artificial Intelligence to support smarter agriculture.*
+## 1. Abstract
+
+Early and accurate detection of foliar diseases is essential to protect crop yields and minimize unnecessary pesticide application. This project develops a complete, modular AI-powered screening system built around Convolutional Neural Networks (CNNs). Starting with tomato leaves from the public PlantVillage dataset (`18,160` raw images across 10 classes), the pipeline enforces strict leakage-free dataset splitting using SHA-256 exact deduplication and perceptual-hash (`dHash`) near-duplicate clustering before training a two-stage `MobileNetV2` classifier. On the held-out test split of `2,724` unseen images, the model achieves **93.43% test accuracy** and **91.81% macro F1-score**. A responsive Streamlit web application provides real-time leaf upload, top-3 probability breakdowns, non-chemical preventive guidance, model performance inspection, and SQLite prediction history tracking.
+
+---
+
+## 2. Problem Statement
+
+Farmers—especially smallholders in rural regions—often rely on manual visual inspection or delayed visits from agricultural extension officers to identify leaf diseases. Misdiagnosis or late detection leads to rapid disease spread, yield loss, and overuse of chemical sprays. Manual laboratory testing is reliable but expensive and slow. There is a need for an accessible, fast, and transparent preliminary leaf disease screening tool.
+
+---
+
+## 3. Existing System vs. Proposed System
+
+| Aspect | Existing System | Proposed System |
+| :--- | :--- | :--- |
+| **Diagnosis Speed** | Slow manual inspection or lab turnaround | Instant CNN screening in seconds |
+| **Accessibility** | Requires physical access to specialists | Runs locally in any browser via Streamlit |
+| **Data Splitting** | Naive academic demos often leak near-duplicates across splits | SHA-256 deduplication + dHash near-duplicate grouping via `StratifiedGroupKFold` |
+| **Transparency** | Black-box single label without caveats | Top-3 probabilities, low-confidence warning (`< 60%`), and expert confirmation disclaimer |
+| **Record Keeping** | Paper notes or none | Lightweight SQLite history (`data/predictions.db`) without storing raw image bloat |
+
+---
+
+## 4. Project Objectives
+
+1. Build a reproducible, leakage-free image preprocessing pipeline for PlantVillage leaf images.
+2. Train and fine-tune a CPU-friendly transfer-learning CNN (`MobileNetV2`) with balanced class weights.
+3. Evaluate model generalization honestly on a strictly held-out test dataset.
+4. Provide structured agricultural reference guidance separating general prevention from expert-approved treatments.
+5. Deliver a clean, multi-page Streamlit web interface backed by SQLite history and automated pytest tests.
+6. Architect `config.py` and `utils/` cleanly so additional crops (Rice, Potato, Chilli) can be added easily later.
+
+---
+
+## 5. Features
+
+- **Automated Dataset Acquisition & Auditing:** Resumable sparse download of Tomato classes from PlantVillage GitHub, image integrity verification, exact SHA-256 duplicate removal, and near-duplicate `dHash` clustering.
+- **Two-Stage CNN Training:** Frozen ImageNet feature extraction followed by selective top-layer fine-tuning with `ModelCheckpoint`, `EarlyStopping`, and `ReduceLROnPlateau`.
+- **Honest Evaluation Dashboard:** Clear separation of validation vs. held-out test metrics, per-class Precision/Recall/F1 table, training curves, and confusion matrix heatmap.
+- **Interactive Disease Detection:** Drag-and-drop image upload (`JPG`, `JPEG`, `PNG`, `BMP`, `WEBP`), top-3 confidence chart, preliminary warning banner, and tabbed disease info.
+- **SQLite Prediction History:** Logs filename, crop, predicted disease, confidence score, and timestamp with CSV export.
+
+---
+
+## 6. Technology Stack
+
+- **Language:** Python 3.13
+- **Deep Learning:** TensorFlow 2.22, Keras (`MobileNetV2`)
+- **Image Processing:** Pillow, OpenCV
+- **Data & Metrics:** NumPy, Pandas, Scikit-learn
+- **Visualization:** Matplotlib, Seaborn
+- **Web Frontend:** Streamlit
+- **Database:** SQLite (`sqlite3`)
+- **Testing & Notebooks:** Pytest, Jupyter Notebook (`nbformat`)
+
+---
+
+## 7. Dataset Details
+
+- **Source:** [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) (`raw/color`)
+- **Active Crop Scope:** Tomato (`10` classes)
+- **Audited Counts:**
+  - Total raw files scanned: `18,160`
+  - Corrupt images skipped: `0`
+  - Exact SHA-256 duplicates removed: `14`
+  - Total clean images: `18,146` (`18,116` near-duplicate `dHash` groups)
+  - Leakage-free splits (`70% / 15% / 15%`): **Train:** `12,699` | **Validation:** `2,723` | **Test:** `2,724`
+
+| PlantVillage Folder | Display Name | Raw Image Count |
+| :--- | :--- | :---: |
+| `Tomato___Bacterial_spot` | Tomato Bacterial Spot | 2,127 |
+| `Tomato___Early_blight` | Tomato Early Blight | 1,000 |
+| `Tomato___Late_blight` | Tomato Late Blight | 1,909 |
+| `Tomato___Leaf_Mold` | Tomato Leaf Mold | 952 |
+| `Tomato___Septoria_leaf_spot` | Tomato Septoria Leaf Spot | 1,771 |
+| `Tomato___Spider_mites Two-spotted_spider_mite` | Tomato Spider Mites (Two-Spotted Spider Mite) | 1,676 |
+| `Tomato___Target_Spot` | Tomato Target Spot | 1,404 |
+| `Tomato___Tomato_Yellow_Leaf_Curl_Virus` | Tomato Yellow Leaf Curl Virus (TYLCV) | 5,357 |
+| `Tomato___Tomato_mosaic_virus` | Tomato Mosaic Virus (ToMV) | 373 |
+| `Tomato___healthy` | Tomato Healthy | 1,591 |
+
+---
+
+## 8. System Architecture
+
+```text
++-----------------------+      +-----------------------------+      +---------------------------+
+| PlantVillage Raw Data | ---> | Data Preprocessing (Module) | ---> | Leakage-Free Splits (CSV) |
+| (10 Tomato Classes)   |      | RGB, 224x224, [0,1], dHash  |      | Train / Val / Test        |
++-----------------------+      +-----------------------------+      +---------------------------+
+                                                                                 |
+                                                                                 v
++-----------------------+      +-----------------------------+      +---------------------------+
+| Streamlit Web UI      | <--- | Independent Predictor       | <--- | MobileNetV2 CNN (.keras)  |
+| (app.py - 4 Pages)    |      | (src/predict.py)            |      | 2-Stage Transfer Learning |
++-----------------------+      +-----------------------------+      +---------------------------+
+         |                                      |
+         v                                      v
++-----------------------+      +-----------------------------+
+| SQLite History DB     |      | Disease Knowledge Base      |
+| (data/predictions.db) |      | (utils/disease_info.py)     |
++-----------------------+      +-----------------------------+
+```
+
+---
+
+## 9. Project Folder Structure
+
+```text
+AI-Based-Crop-Disease-Detection/
+├── app.py                        # Multi-page Streamlit frontend
+├── config.py                     # Central paths, hyperparameters, crop mapping
+├── requirements.txt              # Python dependencies
+├── pytest.ini                    # Pytest path configuration
+├── README.md                     # Project documentation
+├── .gitignore
+├── dataset/
+│   ├── README.md                 # Dataset download & setup guide
+│   ├── dataset_summary.json      # Audited class & split counts
+│   └── splits_manifest.csv       # Leakage-free train/val/test manifest
+├── models/
+│   ├── README.md                 # Model artifacts guide
+│   ├── crop_disease_mobilenetv2.keras
+│   ├── class_indices.json
+│   ├── model_config.json
+│   ├── preprocessing_config.json
+│   └── training_history.json
+├── notebooks/
+│   └── crop_disease_training.ipynb
+├── src/
+│   ├── __init__.py
+│   ├── data_preprocessing.py     # Download, validation, dedup, splits, tf.data
+│   ├── model_utils.py            # MobileNetV2 builder & model loader
+│   ├── train_model.py            # 2-stage training with class weights
+│   ├── evaluate_model.py         # Held-out test metrics & plots
+│   └── predict.py                # Independent inference module
+├── utils/
+│   ├── __init__.py
+│   ├── disease_info.py           # Agricultural disease reference cards
+│   └── database.py               # SQLite prediction history CRUD
+├── results/
+│   ├── README.md
+│   ├── evaluation_metrics.json
+│   ├── classification_report.json
+│   ├── confusion_matrix.png
+│   └── training_curves.png
+├── screenshots/
+│   └── README.md
+└── tests/
+    ├── README.md
+    ├── test_app.py
+    ├── test_database.py
+    ├── test_prediction.py
+    └── test_preprocessing.py
+```
+
+---
+
+## 10. Installation & Execution Instructions (Windows)
+
+### Step 1: Create and activate virtual environment
+
+```powershell
+python -m venv venv
+venv\Scripts\activate
+```
+
+### Step 2: Install dependencies
+
+```powershell
+pip install -r requirements.txt
+```
+
+### Step 3: Download and preprocess the dataset
+
+```powershell
+python -m src.data_preprocessing --download
+```
+
+### Step 4: Train the MobileNetV2 CNN model
+
+```powershell
+python -m src.train_model
+```
+
+### Step 5: Evaluate on the held-out test set
+
+```powershell
+python -m src.evaluate_model
+```
+
+### Step 6: Run automated tests
+
+```powershell
+pytest -v
+```
+
+### Step 7: Launch the Streamlit web application
+
+```powershell
+streamlit run app.py
+```
+
+---
+
+## 11. Model Evaluation Results (Measured)
+
+All results below were measured directly on the **2,724 held-out test images** after two-stage MobileNetV2 training (8 head epochs at `lr=1e-3` + 4 fine-tuning epochs from layer `100` onward with `ReduceLROnPlateau` down to `5e-5`):
+
+| Metric | Measured Value |
+| :--- | :---: |
+| **Validation Accuracy** (separate `2,723`-image split) | **92.73%** (`val_loss: 0.2206`) |
+| **Held-Out Test Accuracy** (`2,724` unseen images) | **93.43%** (`test_loss: 0.2143`) |
+| **Macro Precision / Recall / F1-Score** | **92.97% / 91.24% / 91.81%** |
+| **Weighted Precision / Recall / F1-Score** | **93.75% / 93.43% / 93.36%** |
+
+- **Overfitting / Generalization Check:** Final training accuracy (`93.15%`), best validation accuracy (`92.73%`), and held-out test accuracy (`93.43%`) are closely aligned (validation–test difference `0.70%`), confirming strong generalization without overfitting.
+- Visual artifacts generated in `results/`:
+  - [Training & Validation Curves](results/training_curves.png)
+  - [Held-Out Test Confusion Matrix](results/confusion_matrix.png)
+
+---
+
+## 12. Application Screenshots
+
+Live UI verification can be launched locally with `streamlit run app.py` and screenshots stored in `screenshots/`. Evaluation plots generated from the trained model are available in `results/training_curves.png` and `results/confusion_matrix.png`.
+
+---
+
+## 13. Limitations
+
+- Trained on PlantVillage images captured mostly against uniform studio backgrounds; real-world farm photographs with cluttered backgrounds, harsh shadows, or water droplets may receive lower confidence.
+- Closed-set 10-class softmax classifier: non-tomato leaves or non-plant objects will still be assigned to the closest tomato class.
+- Screening aid only — does not replace laboratory diagnostics or certified agronomist advice.
+
+---
+
+## 14. Future Enhancements
+
+- Expand `ACTIVE_CROPS` in `config.py` to support **Potato**, **Chilli / Bell Pepper**, and **Rice**.
+- Integrate **Grad-CAM** lesion heatmaps for visual explainability on predictions.
+- Add field-captured leaf datasets and an out-of-distribution / non-leaf rejection threshold.
+- Export to **TensorFlow Lite** for offline mobile deployment with regional language support.
+
+---
+
+## 15. References
+
+1. Hughes, D. P., & Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics.* ([PlantVillage GitHub](https://github.com/spMohanty/PlantVillage-Dataset))
+2. Sandler, M., Howard, A., Zhu, M., Zhmoginov, A., & Chen, L.-C. (2018). *MobileNetV2: Inverted Residuals and Linear Bottlenecks.* CVPR.
+3. TensorFlow & Keras Documentation: [https://www.tensorflow.org/](https://www.tensorflow.org/)
+4. Streamlit Documentation: [https://docs.streamlit.io/](https://docs.streamlit.io/)
+
+---
+
+## 16. License
+
+Released under the **MIT License** for academic and educational use.

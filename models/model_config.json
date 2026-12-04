@@ -1,0 +1,25 @@
+{
+  "backbone": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "num_classes": 10,
+  "batch_size": 32,
+  "epochs_head_configured": 8,
+  "epochs_finetune_configured": 4,
+  "head_epochs_ran": 8,
+  "total_epochs_ran": 12,
+  "learning_rate_head": 0.001,
+  "learning_rate_finetune": 0.0001,
+  "dropout_rate": 0.3,
+  "dense_units": 256,
+  "fine_tune_at_layer": 100,
+  "optimizer": "Adam",
+  "loss": "SparseCategoricalCrossentropy",
+  "random_seed": 42,
+  "class_weighted": true,
+  "model_path": "models/crop_disease_mobilenetv2.keras",
+  "trained_at": "2026-12-03 21:43:05"
+}

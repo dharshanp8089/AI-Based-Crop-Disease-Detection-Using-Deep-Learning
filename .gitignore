@@ -1,0 +1,46 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large datasets (do not push PlantVillage images to GitHub)
+dataset/raw/
+dataset/processed/
+dataset/*.zip
+dataset/*.tar.gz
+!dataset/README.md
+
+# Trained model binaries & checkpoints (keep models/README.md and JSON metadata)
+models/*.keras
+models/*.h5
+models/*.weights.h5
+!models/README.md
+
+# Local SQLite database & runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

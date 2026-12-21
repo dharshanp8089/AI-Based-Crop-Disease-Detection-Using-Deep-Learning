@@ -2,6 +2,8 @@
 
 **AgriScan AI** is an end-to-end computer vision, deep learning, and Indian agricultural advisory web platform built with **TensorFlow/Keras (`MobileNetV2`)**, **Streamlit**, **Supabase Authentication & PostgreSQL (with SQLite fallback)**, and **Hugging Face Hub** private model hosting. It screens uploaded or camera-captured leaf photographs across **five crops and 30 disease/health classes**, pairs results with bilingual (**English** and **Tamil**) crop-management guidance tailored to **28 Indian States and 8 Union Territories**, validates chemical recommendations strictly against current **CIBRC / PPQS** registrations, and exports structured **PDF** and **Markdown** reports.
 
+**Live Application:** [https://agriscan-ai-crop-disease-detection.streamlit.app/](https://agriscan-ai-crop-disease-detection.streamlit.app/)
+
 ---
 
 ## 1. Project Overview
@@ -328,7 +330,8 @@ Latest verified test run covers **`70 passed`** checks across:
 
 ---
 
-## 20. Author & GitHub Repository
+## 20. Live Application, Author & GitHub Repository
 
+- **Live Web App (Streamlit Community Cloud):** [https://agriscan-ai-crop-disease-detection.streamlit.app/](https://agriscan-ai-crop-disease-detection.streamlit.app/)
 - **Maintainer:** Dharshan P (`pdhar8089` / `dharshanp8089`)
 - **GitHub Repository:** [https://github.com/dharshanp8089/AI-Based-Crop-Disease-Detection-Using-Deep-Learning](https://github.com/dharshanp8089/AI-Based-Crop-Disease-Detection-Using-Deep-Learning)

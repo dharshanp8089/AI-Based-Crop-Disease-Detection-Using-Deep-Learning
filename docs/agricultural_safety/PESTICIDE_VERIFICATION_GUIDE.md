@@ -1,6 +1,6 @@
 # Indian Pesticide Safety & CIBRC Verification Guide
 
-**Validator Module:** [pesticide_verification.py](file:///d:/COLLEGE/Project/AI%20PLANT/utils/pesticide_verification.py)
+**Validator Module:** [`utils/pesticide_verification.py`](../../utils/pesticide_verification.py)
 
 ---
 

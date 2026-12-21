@@ -1,7 +1,7 @@
 # Treatment Knowledge Base & Regional Database Schema
 
 **Target Database:** Supabase PostgreSQL (`public` schema)  
-**Migration Script:** [001_indian_knowledge_base.sql](file:///d:/COLLEGE/Project/AI%20PLANT/supabase/migrations/001_indian_knowledge_base.sql)
+**Migration Script:** [`supabase/migrations/001_indian_knowledge_base.sql`](../../supabase/migrations/001_indian_knowledge_base.sql)
 
 ---
 
@@ -52,6 +52,6 @@ treatment_sources ──┬─┴─> disease_treatment_knowledge (EN/TA + state
 ## 4. Applying the Migration in Supabase
 
 1. Open your Supabase Dashboard → **SQL Editor**.
-2. Paste the contents of [001_indian_knowledge_base.sql](file:///d:/COLLEGE/Project/AI%20PLANT/supabase/migrations/001_indian_knowledge_base.sql) and run it.
+2. Paste the contents of [`supabase/migrations/001_indian_knowledge_base.sql`](../../supabase/migrations/001_indian_knowledge_base.sql) and run it.
 3. Verify the tables appear under **Table Editor** with RLS enabled.
-4. Until this SQL migration is executed in your Supabase project, AgriScan AI transparently uses the verified local JSON store (`data/knowledge/indian_agricultural_kb.json`) for read-only knowledge retrieval while keeping Supabase `public.predictions` intact.
+4. Until this SQL migration is executed in your Supabase project, AgriScan AI transparently uses the verified local JSON store (`utils/data/indian_agricultural_kb.json`) for read-only knowledge retrieval while keeping Supabase `public.predictions` intact.

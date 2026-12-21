@@ -16,6 +16,8 @@ __pycache__/
 
 # Large datasets (do not push PlantVillage images to GitHub)
 dataset/raw/
+dataset/*_raw/
+dataset/*_archive/
 dataset/processed/
 dataset/*.zip
 dataset/*.tar.gz
@@ -23,12 +25,14 @@ dataset/*.tar.gz
 
 # Trained model binaries & checkpoints (keep models/README.md and JSON metadata)
 models/*.keras
+models/**/*.keras
 models/*.h5
 models/*.weights.h5
+models/.cache/
 !models/README.md
 
 # Local SQLite database & runtime data
-data/
+/data/
 *.db
 *.sqlite
 *.sqlite3
@@ -36,6 +40,7 @@ data/
 # Environment & secrets
 .env
 .env.local
+.streamlit/secrets.toml
 *.key
 *.pem
 

@@ -1,0 +1,19 @@
+{
+  "audited_at": "2026-12-18 19:15:55",
+  "raw_blur_warnings_including_removed_duplicates": 389,
+  "clean_images_total": 1451,
+  "blurry_flagged_in_clean_split": 330,
+  "flagged_with_sharp_tile_max_ge_35": 210,
+  "flagged_by_class": {
+    "Brown Spot": 142,
+    "Bacterial Leaf Blight": 117,
+    "Tungro Virus": 67,
+    "Healthy Leaf": 4
+  },
+  "flagged_full_lap_median": 18.38,
+  "flagged_center_lap_median": 19.3,
+  "flagged_tile_max_lap_median": 45.63,
+  "unusable_images_removed": 0,
+  "splits_modified": false,
+  "conclusion": "Visual and tile-sharpness inspection of the lowest Laplacian-variance Rice images confirmed genuine in-field leaf symptoms with out-of-focus background bokeh rather than corrupted or unreadable images. Zero clean images were removed; the exact 1,014 / 218 / 219 leakage-safe splits were preserved."
+}

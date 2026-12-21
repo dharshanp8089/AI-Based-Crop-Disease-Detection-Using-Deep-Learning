@@ -1,0 +1,28 @@
+{
+  "title": "SAR-CLD-2024: A Comprehensive Dataset for Cotton Leaf Disease Detection",
+  "doi": "10.17632/b3jy2p6k8w.2",
+  "repository_url": "https://data.mendeley.com/datasets/b3jy2p6k8w/2",
+  "authors": [
+    "Prayma Bishshash",
+    "Md Asraful Sharker Nirob",
+    "Md. Habibur Shikder",
+    "Afjal Sarower"
+  ],
+  "licence_short_name": "CC BY 4.0",
+  "licence_full_name": "Creative Commons Attribution 4.0 International",
+  "licence_url": "http://creativecommons.org/licenses/by/4.0",
+  "downloaded_at": "2026-12-18 20:16:14",
+  "archive_selected": "Original Dataset.zip",
+  "archive_size_mb": 258.06,
+  "excluded_archive": "Augmented Dataset.zip (skipped intentionally)",
+  "other_root_files_present": [
+    {
+      "filename": "Augmented Dataset.zip",
+      "size_bytes": 1298312327
+    },
+    {
+      "filename": "Original Dataset.zip",
+      "size_bytes": 270591498
+    }
+  ]
+}

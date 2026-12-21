@@ -1,0 +1,38 @@
+{
+  "crop": "Chilli",
+  "dataset_doi": "10.17632/ymt8k9bjkn.3",
+  "backbone": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "num_classes": 6,
+  "batch_size": 32,
+  "epochs_head_configured": 8,
+  "epochs_finetune_configured": 4,
+  "head_epochs_ran": 8,
+  "total_epochs_ran": 12,
+  "learning_rate_head": 0.001,
+  "learning_rate_finetune": 0.0001,
+  "random_seed": 42,
+  "class_weighted": true,
+  "class_weights": {
+    "0": 2.029874213836478,
+    "1": 1.7493224932249323,
+    "2": 0.7293785310734463,
+    "3": 0.6723958333333333,
+    "4": 0.6940860215053763,
+    "5": 1.5705596107055961
+  },
+  "condition_categories": {
+    "Chilli___Bacterial_Spot": "infectious_bacterial",
+    "Chilli___Cercospora_Leaf_Spot": "infectious_fungal",
+    "Chilli___Curl_Virus": "infectious_viral",
+    "Chilli___Healthy_Leaf": "healthy",
+    "Chilli___Nutrition_Deficiency": "nutritional_deficiency",
+    "Chilli___White_spot": "foliar_lesion_condition"
+  },
+  "model_path": "models/crop_models/chilli_mobilenetv2.keras",
+  "trained_at": "2026-12-18 17:58:13"
+}

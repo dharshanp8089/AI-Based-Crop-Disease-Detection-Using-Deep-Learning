@@ -1,0 +1,34 @@
+{
+  "audited_at": "2026-12-18 17:03:03",
+  "total_files": 2152,
+  "total_size_mb": 37.61,
+  "corrupt_count": 0,
+  "blank_count": 0,
+  "blurry_warning_count": 0,
+  "median_blur_score": 5590.27,
+  "per_class": {
+    "Potato___Early_blight": {
+      "files": 1000,
+      "size_mb": 19.01,
+      "corrupt": 0,
+      "blank": 0,
+      "blurry_warnings": 0
+    },
+    "Potato___healthy": {
+      "files": 152,
+      "size_mb": 2.9,
+      "corrupt": 0,
+      "blank": 0,
+      "blurry_warnings": 0
+    },
+    "Potato___Late_blight": {
+      "files": 1000,
+      "size_mb": 15.7,
+      "corrupt": 0,
+      "blank": 0,
+      "blurry_warnings": 0
+    }
+  },
+  "corrupt_samples": [],
+  "blank_samples": []
+}

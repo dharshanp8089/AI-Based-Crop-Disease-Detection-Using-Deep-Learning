@@ -1,0 +1,267 @@
+{
+  "country": "India",
+  "last_updated": "2026-12-18",
+  "states_and_uts": {
+    "Tamil Nadu": {
+      "type": "State",
+      "primary_university": "Tamil Nadu Agricultural University (TNAU)",
+      "portal_url": "https://agritech.tnau.ac.in/",
+      "recommendation_priority": ["Tamil Nadu", "National"],
+      "districts": [
+        "Ariyalur", "Chengalpattu", "Chennai", "Coimbatore", "Cuddalore",
+        "Dharmapuri", "Dindigul", "Erode", "Kallakurichi", "Kanchipuram",
+        "Kanniyakumari", "Karur", "Krishnagiri", "Madurai", "Mayiladuthurai",
+        "Nagapattinam", "Namakkal", "Nilgiris", "Perambalur", "Pudukkottai",
+        "Ramanathapuram", "Ranipet", "Salem", "Sivaganga", "Tenkasi",
+        "Thanjavur", "Theni", "Thoothukudi", "Tiruchirappalli", "Tirunelveli",
+        "Tirupathur", "Tiruppur", "Tiruvallur", "Tiruvannamalai", "Tiruvarur",
+        "Vellore", "Viluppuram", "Virudhunagar"
+      ]
+    },
+    "Andhra Pradesh": {
+      "type": "State",
+      "primary_university": "Acharya N.G. Ranga Agricultural University (ANGRAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Anantapuramu", "Chittoor", "East Godavari", "Guntur", "Krishna", "Kurnool", "Prakasam", "Visakhapatnam", "West Godavari", "YSR Kadapa"]
+    },
+    "Arunachal Pradesh": {
+      "type": "State",
+      "primary_university": "Central Agricultural University / ICAR KVK Network",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Changlang", "East Siang", "Lohit", "Lower Subansiri", "Papum Pare", "Tawang", "West Kameng"]
+    },
+    "Assam": {
+      "type": "State",
+      "primary_university": "Assam Agricultural University (AAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Barpeta", "Cachar", "Dibrugarh", "Jorhat", "Kamrup", "Nagaon", "Sivasagar", "Sonitpur", "Tinsukia"]
+    },
+    "Bihar": {
+      "type": "State",
+      "primary_university": "Bihar Agricultural University / Dr. Rajendra Prasad Central Agricultural University & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Begusarai", "Bhagalpur", "Darbhanga", "Gaya", "Muzaffarpur", "Nalanda", "Patna", "Purnia", "Samastipur", "Vaishali"]
+    },
+    "Chhattisgarh": {
+      "type": "State",
+      "primary_university": "Indira Gandhi Krishi Vishwavidyalaya (IGKV) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bastar", "Bilaspur", "Dhamtari", "Durg", "Janjgir-Champa", "Korba", "Raigarh", "Raipur", "Rajnandgaon"]
+    },
+    "Goa": {
+      "type": "State",
+      "primary_university": "ICAR-CCARI & Goa State KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["North Goa", "South Goa"]
+    },
+    "Gujarat": {
+      "type": "State",
+      "primary_university": "Anand Agricultural University (AAU) / State Agricultural Universities & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Ahmedabad", "Anand", "Banaskantha", "Bharuch", "Bhavnagar", "Junagadh", "Kachchh", "Mehsana", "Rajkot", "Surat", "Vadodara"]
+    },
+    "Haryana": {
+      "type": "State",
+      "primary_university": "CCS Haryana Agricultural University (HAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Ambala", "Bhiwani", "Faridabad", "Gurugram", "Hisar", "Jind", "Karnal", "Kurukshetra", "Panipat", "Rohtak", "Sirsa", "Sonipat"]
+    },
+    "Himachal Pradesh": {
+      "type": "State",
+      "primary_university": "CSK Himachal Pradesh Krishi Vishvavidyalaya / YSP UHF & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kullu", "Mandi", "Shimla", "Sirmaur", "Solan", "Una"]
+    },
+    "Jharkhand": {
+      "type": "State",
+      "primary_university": "Birsa Agricultural University (BAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bokaro", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum", "Giridih", "Hazaribagh", "Palamu", "Ranchi"]
+    },
+    "Karnataka": {
+      "type": "State",
+      "primary_university": "UAS Bengaluru / UHS Bagalkot & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bagalkot", "Belagavi", "Bengaluru Rural", "Bengaluru Urban", "Chikkaballapur", "Dakshina Kannada", "Davanagere", "Dharwad", "Hassan", "Kolar", "Mandya", "Mysuru", "Shivamogga", "Tumakuru"]
+    },
+    "Kerala": {
+      "type": "State",
+      "primary_university": "Kerala Agricultural University (KAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Alappuzha", "Ernakulam", "Idukki", "Kannur", "Kasaragod", "Kollam", "Kottayam", "Kozhikode", "Malappuram", "Palakkad", "Pathanamthitta", "Thiruvananthapuram", "Thrissur", "Wayanad"]
+    },
+    "Madhya Pradesh": {
+      "type": "State",
+      "primary_university": "JNKVV Jabalpur / RVSKVV Gwalior & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bhopal", "Chhindwara", "Dewas", "Gwalior", "Hoshangabad", "Indore", "Jabalpur", "Mandsaur", "Rewa", "Sagar", "Satna", "Ujjain"]
+    },
+    "Maharashtra": {
+      "type": "State",
+      "primary_university": "MPKV Rahuri / PDKV Akola / VNMKV Parbhani & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Ahmednagar", "Akola", "Amravati", "Aurangabad", "Jalgaon", "Kolhapur", "Nagpur", "Nashik", "Pune", "Sangli", "Satara", "Solapur"]
+    },
+    "Manipur": {
+      "type": "State",
+      "primary_university": "Central Agricultural University (CAU Imphal) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bishnupur", "Churachandpur", "Imphal East", "Imphal West", "Senapati", "Thoubal"]
+    },
+    "Meghalaya": {
+      "type": "State",
+      "primary_university": "ICAR Research Complex for NEH Region & State KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["East Garo Hills", "East Khasi Hills", "Ri-Bhoi", "West Garo Hills", "West Jaintia Hills"]
+    },
+    "Mizoram": {
+      "type": "State",
+      "primary_university": "Central Agricultural University / ICAR KVK Network",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Aizawl", "Champhai", "Kolasib", "Lunglei", "Serchhip"]
+    },
+    "Nagaland": {
+      "type": "State",
+      "primary_university": "ICAR Research Complex / Nagaland University SASRD & KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Dimapur", "Kohima", "Mokokchung", "Mon", "Wokha", "Zunheboto"]
+    },
+    "Odisha": {
+      "type": "State",
+      "primary_university": "Odisha University of Agriculture & Technology (OUAT) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Balasore", "Bargarh", "Cuttack", "Ganjam", "Kalahandi", "Kendrapara", "Khordha", "Koraput", "Mayurbhanj", "Puri", "Sambalpur"]
+    },
+    "Punjab": {
+      "type": "State",
+      "primary_university": "Punjab Agricultural University (PAU) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Amritsar", "Bathinda", "Firozpur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Ludhiana", "Moga", "Patiala", "Sangrur"]
+    },
+    "Rajasthan": {
+      "type": "State",
+      "primary_university": "MPUAT Udaipur / SKRAU Bikaner & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Ajmer", "Alwar", "Bikaner", "Jaipur", "Jodhpur", "Kota", "Nagaur", "Sikar", "Sri Ganganagar", "Udaipur"]
+    },
+    "Sikkim": {
+      "type": "State",
+      "primary_university": "ICAR-NOFRI Tadong & Sikkim KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["East Sikkim", "North Sikkim", "South Sikkim", "West Sikkim"]
+    },
+    "Telangana": {
+      "type": "State",
+      "primary_university": "PJTSAU Hyderabad / SKLTSHU & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Adilabad", "Hyderabad", "Karimnagar", "Khammam", "Mahabubnagar", "Medak", "Nalgonda", "Nizamabad", "Rangareddy", "Siddipet", "Warangal"]
+    },
+    "Tripura": {
+      "type": "State",
+      "primary_university": "ICAR Tripura Centre & State KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Dhalai", "Gomati", "North Tripura", "Sepahijala", "South Tripura", "West Tripura"]
+    },
+    "Uttar Pradesh": {
+      "type": "State",
+      "primary_university": "CSAUA&T Kanpur / ANDUA&T Ayodhya / SVPUA&T Meerut & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Agra", "Aligarh", "Ayodhya", "Bareilly", "Gorakhpur", "Jhansi", "Kanpur Nagar", "Lucknow", "Meerut", "Prayagraj", "Varanasi"]
+    },
+    "Uttarakhand": {
+      "type": "State",
+      "primary_university": "GBPUAT Pantnagar & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Almora", "Chamoli", "Dehradun", "Haridwar", "Nainital", "Pauri Garhwal", "Tehri Garhwal", "Udham Singh Nagar"]
+    },
+    "West Bengal": {
+      "type": "State",
+      "primary_university": "Bidhan Chandra Krishi Viswavidyalaya (BCKV) & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Bankura", "Bardhaman", "Birbhum", "Cooch Behar", "Hooghly", "Howrah", "Jalpaiguri", "Malda", "Murshidabad", "Nadia", "North 24 Parganas"]
+    },
+    "Andaman and Nicobar Islands": {
+      "type": "Union Territory",
+      "primary_university": "ICAR-CIARI Port Blair & Island KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Nicobar", "North and Middle Andaman", "South Andaman"]
+    },
+    "Chandigarh": {
+      "type": "Union Territory",
+      "primary_university": "ICAR Regional KVK / PAU Advisory",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Chandigarh"]
+    },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+      "type": "Union Territory",
+      "primary_university": "Navsari Agricultural University & Regional KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Dadra and Nagar Haveli", "Daman", "Diu"]
+    },
+    "Delhi": {
+      "type": "Union Territory",
+      "primary_university": "ICAR-IARI Pusa & KVK Ujwa",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Central Delhi", "East Delhi", "New Delhi", "North Delhi", "South Delhi", "West Delhi"]
+    },
+    "Jammu and Kashmir": {
+      "type": "Union Territory",
+      "primary_university": "SKUAST-Jammu / SKUAST-Kashmir & ICAR KVK",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Anantnag", "Baramulla", "Budgam", "Jammu", "Kathua", "Pulwama", "Srinagar", "Udhampur"]
+    },
+    "Ladakh": {
+      "type": "Union Territory",
+      "primary_university": "SKUAST-K Leh / DIHAR-DRDO & KVK Leh/Kargil",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Kargil", "Leh"]
+    },
+    "Lakshadweep": {
+      "type": "Union Territory",
+      "primary_university": "ICAR-CPCRI & KVK Lakshadweep",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National"],
+      "districts": ["Lakshadweep"]
+    },
+    "Puducherry": {
+      "type": "Union Territory",
+      "primary_university": "PAJANCOA & RI Karaikal / PKVK Puducherry (TNAU-aligned agro-climatic zone)",
+      "portal_url": "https://icar.org.in/",
+      "recommendation_priority": ["National", "Tamil Nadu"],
+      "districts": ["Karaikal", "Mahe", "Puducherry", "Yanam"]
+    }
+  }
+}

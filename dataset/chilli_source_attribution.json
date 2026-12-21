@@ -1,0 +1,17 @@
+{
+  "title": "Image Dataset on Chili Leaf Diseases in the Krishna River Basin of the Deccan Plateau, India",
+  "doi": "10.17632/ymt8k9bjkn.3",
+  "repository_url": "https://data.mendeley.com/datasets/ymt8k9bjkn/3",
+  "authors": [
+    "RASHMI LAXMIKANT MALGHAN",
+    "Lingaraj K",
+    "Karthik Rao M C",
+    "Lalit Garg"
+  ],
+  "licence_short_name": "CC BY 4.0",
+  "licence_full_name": "Creative Commons Attribution 4.0 International",
+  "licence_url": "http://creativecommons.org/licenses/by/4.0",
+  "downloaded_at": "2026-12-18 17:23:17",
+  "archive_selected": "Chili Leaf Disease Original Dataset.zip",
+  "excluded_archive": "Chili Leaf Disease Augmented Dataset.zip (skipped intentionally)"
+}

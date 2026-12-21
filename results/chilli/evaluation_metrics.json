@@ -1,0 +1,82 @@
+{
+  "crop": "Chilli",
+  "evaluated_at": "2026-12-18 17:58:29",
+  "val_samples": 277,
+  "test_samples": 279,
+  "validation_accuracy": 0.9711191058158875,
+  "validation_loss": 0.13768738508224487,
+  "test_accuracy": 0.967741935483871,
+  "test_loss": 0.11388470232486725,
+  "precision_macro": 0.9649148151581636,
+  "recall_macro": 0.9462752089563683,
+  "f1_macro": 0.9539003509358164,
+  "precision_weighted": 0.9684282122414044,
+  "recall_weighted": 0.967741935483871,
+  "f1_weighted": 0.9670026589886919,
+  "confusion_matrix": [
+    [
+      21,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      22,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      64,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      68,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      68,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      27
+    ]
+  ],
+  "class_labels": [
+    "Chilli Bacterial Spot",
+    "Chilli Cercospora Leaf Spot",
+    "Chilli Curl Virus",
+    "Chilli Healthy Leaf",
+    "Chilli Nutrition Deficiency",
+    "Chilli White spot"
+  ],
+  "condition_categories": {
+    "Chilli___Bacterial_Spot": "infectious_bacterial",
+    "Chilli___Cercospora_Leaf_Spot": "infectious_fungal",
+    "Chilli___Curl_Virus": "infectious_viral",
+    "Chilli___Healthy_Leaf": "healthy",
+    "Chilli___Nutrition_Deficiency": "nutritional_deficiency",
+    "Chilli___White_spot": "foliar_lesion_condition"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "samples": [
+    {
+      "actual_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "predicted_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "condition_category": "infectious_bacterial",
+      "viral_disease": false,
+      "confidence": 0.9303,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309950589_1096526231050520_832987334448539271_n.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "predicted_raw_label": "Rice___Healthy_Leaf",
+      "condition_category": "healthy",
+      "viral_disease": false,
+      "confidence": 0.5743,
+      "correct": false,
+      "filepath": "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310002278_817225236263649_3961895793977925231_n (1).jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "predicted_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "condition_category": "infectious_bacterial",
+      "viral_disease": false,
+      "confidence": 0.8796,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310116581_5529911123723324_4187199742885998953_n.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Brown_Spot",
+      "predicted_raw_label": "Rice___Brown_Spot",
+      "condition_category": "infectious_fungal",
+      "viral_disease": false,
+      "confidence": 0.9993,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Brown Spot/309914653_1176550713259738_1105670629556489780_n.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Brown_Spot",
+      "predicted_raw_label": "Rice___Brown_Spot",
+      "condition_category": "infectious_fungal",
+      "viral_disease": false,
+      "confidence": 1.0,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Brown Spot/309926482_543090584297337_3614563266431093962_n.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Brown_Spot",
+      "predicted_raw_label": "Rice___Brown_Spot",
+      "condition_category": "infectious_fungal",
+      "viral_disease": false,
+      "confidence": 0.9898,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Brown Spot/310090427_533931768138521_5214171824331083059_n.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Healthy_Leaf",
+      "predicted_raw_label": "Rice___Healthy_Leaf",
+      "condition_category": "healthy",
+      "viral_disease": false,
+      "confidence": 0.9944,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Healthy Leaf/IMG20231027082814_01.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Healthy_Leaf",
+      "predicted_raw_label": "Rice___Bacterial_Leaf_Blight",
+      "condition_category": "infectious_bacterial",
+      "viral_disease": false,
+      "confidence": 0.9734,
+      "correct": false,
+      "filepath": "dataset/rice_raw/Original Images/Healthy Leaf/IMG20231027083007_01.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Healthy_Leaf",
+      "predicted_raw_label": "Rice___Healthy_Leaf",
+      "condition_category": "healthy",
+      "viral_disease": false,
+      "confidence": 0.9602,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Healthy Leaf/IMG20231027083140_01.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Tungro_Virus",
+      "predicted_raw_label": "Rice___Tungro_Virus",
+      "condition_category": "infectious_viral",
+      "viral_disease": true,
+      "confidence": 0.9541,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Tungro Virus/14fd1f33-d623-4c6e-9ab3-26a95ad4afae.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Tungro_Virus",
+      "predicted_raw_label": "Rice___Tungro_Virus",
+      "condition_category": "infectious_viral",
+      "viral_disease": true,
+      "confidence": 0.9455,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Tungro Virus/20231027_082937.jpg"
+    },
+    {
+      "actual_raw_label": "Rice___Tungro_Virus",
+      "predicted_raw_label": "Rice___Tungro_Virus",
+      "condition_category": "infectious_viral",
+      "viral_disease": true,
+      "confidence": 0.9804,
+      "correct": true,
+      "filepath": "dataset/rice_raw/Original Images/Tungro Virus/20231027_083908.jpg"
+    }
+  ],
+  "total": 12,
+  "matched": 10
+}

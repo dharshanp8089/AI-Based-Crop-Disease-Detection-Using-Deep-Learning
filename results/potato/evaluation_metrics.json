@@ -1,0 +1,38 @@
+{
+  "crop": "Potato",
+  "evaluated_at": "2026-12-18 17:11:47",
+  "val_samples": 324,
+  "test_samples": 324,
+  "validation_accuracy": 0.9845678806304932,
+  "validation_loss": 0.0412963442504406,
+  "test_accuracy": 0.9691358024691358,
+  "test_loss": 0.08887948095798492,
+  "precision_macro": 0.9242592592592592,
+  "recall_macro": 0.9777777777777779,
+  "f1_macro": 0.9471806500377928,
+  "precision_weighted": 0.972582304526749,
+  "recall_weighted": 0.9691358024691358,
+  "f1_weighted": 0.9698496682623667,
+  "confusion_matrix": [
+    [
+      148,
+      2,
+      0
+    ],
+    [
+      2,
+      142,
+      6
+    ],
+    [
+      0,
+      0,
+      24
+    ]
+  ],
+  "class_labels": [
+    "Potato Early blight",
+    "Potato Late blight",
+    "Potato healthy"
+  ]
+}

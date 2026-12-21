@@ -1,6 +1,6 @@
 # AI-Based Crop Disease Detection Using Deep Learning
 
-An end-to-end computer vision and deep learning web application that screens tomato leaf photographs for **10 plant health categories** (healthy foliage and 9 common diseases/pests) using **MobileNetV2 transfer learning**, **TensorFlow/Keras**, **SQLite**, and **Streamlit**.
+An end-to-end computer vision, deep learning, and Indian agricultural advisory web application (**AgriScan AI**) that screens leaf photographs across **5 active crops and 30 health/disease categories** (**Tomato**, **Potato**, **Indian Hot Chilli**, **Rice**, and **Cotton**) using independent crop-specific **MobileNetV2 transfer-learning** models, **TensorFlow/Keras**, **Supabase PostgreSQL + SQLite fallback**, and **Streamlit**.
 
 ---
 
@@ -44,8 +44,11 @@ Farmers—especially smallholders in rural regions—often rely on manual visual
 - **Automated Dataset Acquisition & Auditing:** Resumable sparse download of Tomato classes from PlantVillage GitHub, image integrity verification, exact SHA-256 duplicate removal, and near-duplicate `dHash` clustering.
 - **Two-Stage CNN Training:** Frozen ImageNet feature extraction followed by selective top-layer fine-tuning with `ModelCheckpoint`, `EarlyStopping`, and `ReduceLROnPlateau`.
 - **Honest Evaluation Dashboard:** Clear separation of validation vs. held-out test metrics, per-class Precision/Recall/F1 table, training curves, and confusion matrix heatmap.
-- **Interactive Disease Detection:** Drag-and-drop image upload (`JPG`, `JPEG`, `PNG`, `BMP`, `WEBP`), top-3 confidence chart, preliminary warning banner, and tabbed disease info.
-- **SQLite Prediction History:** Logs filename, crop, predicted disease, confidence score, and timestamp with CSV export.
+- **Interactive Disease Detection:** Photo upload (`JPG`, `JPEG`, `PNG`, `BMP`, `WEBP`) + live camera scan, top-3 confidence chart, preliminary warning banner, separated **Verified vs. Unavailable** management panels, and downloadable **PDF / Markdown** diagnosis reports.
+- **Indian State & District Location Advisory:** Covers all **28 Indian States and 8 Union Territories** with dynamic district dropdowns, prioritizing **TNAU** advisories for Tamil Nadu and verified **ICAR / ICAR-NRIIPM / CIBRC** national guidance elsewhere without inventing district claims.
+- **Verified Indian Pesticide Safety:** Validates chemical options strictly against current **PPQS / CIBRC (`30.09.2026`)** label claims (crop, target, formulation, dose, dilution, PHI), blocks viral-cure claims & restricted/expired chemicals, and displays KVK consultation notices whenever unverified.
+- **English & Tamil (தமிழ்) Interface:** Bilingual UI navigation, disease explanations, cultural/biological guidance, and safety disclaimers.
+- **Supabase Cloud Auth + SQLite Fallback:** User sign-in/sign-up, RLS-protected `public.predictions` history & `public.user_profiles` location persistence, single-row deletion, and offline SQLite fallback (`data/predictions.db`).
 
 ---
 
@@ -56,16 +59,17 @@ Farmers—especially smallholders in rural regions—often rely on manual visual
 - **Image Processing:** Pillow, OpenCV
 - **Data & Metrics:** NumPy, Pandas, Scikit-learn
 - **Visualization:** Matplotlib, Seaborn
-- **Web Frontend:** Streamlit
-- **Database:** SQLite (`sqlite3`)
-- **Testing & Notebooks:** Pytest, Jupyter Notebook (`nbformat`)
+- **Web Frontend:** Streamlit (with English & தமிழ் localization, `fpdf2` PDF reports)
+- **Cloud Database & Auth:** Supabase PostgreSQL + Supabase Auth (Row-Level Security) + SQLite fallback (`sqlite3`)
+- **Official Data Parsing:** `beautifulsoup4`, `pypdf`
+- **Testing & Notebooks:** Pytest (`42/42` passing), Jupyter Notebook (`nbformat`)
 
 ---
 
 ## 7. Dataset Details
 
 - **Source:** [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) (`raw/color`)
-- **Active Crop Scope:** Tomato (`10` classes)
+- **Active Five-Crop Scope:** **30 total classes** (`25,733` clean images across Tomato `10`, Potato `3`, Indian Hot Chilli `6`, Rice `4`, Cotton `7`) — see [FIVE_CROP_MODEL_SUMMARY.md](FIVE_CROP_MODEL_SUMMARY.md) for per-crop datasets, licences, and evaluation metrics.
 - **Audited Counts:**
   - Total raw files scanned: `18,160`
   - Corrupt images skipped: `0`
@@ -143,8 +147,21 @@ AI-Based-Crop-Disease-Detection/
 │   └── predict.py                # Independent inference module
 ├── utils/
 │   ├── __init__.py
-│   ├── disease_info.py           # Agricultural disease reference cards
-│   └── database.py               # SQLite prediction history CRUD
+│   ├── disease_info.py           # Tomato educational disease cards
+│   ├── database.py               # Supabase + SQLite prediction history CRUD
+│   ├── supabase_client.py        # Reusable Supabase Auth & RLS client
+│   ├── location.py               # 28 States + 8 UTs selector & profile sync
+│   ├── pesticide_verification.py # CIBRC label safety validation & rejections
+│   ├── recommendations.py        # Verified Indian regional IPM engine
+│   ├── kb_importer.py            # CSV/HTML/PDF draft ingestion & human review log
+│   ├── translations.py           # English & Tamil localization
+│   ├── report_generator.py       # PDF & Markdown diagnosis report generator
+│   └── data/
+│       ├── india_states_districts.json
+│       └── indian_agricultural_kb.json
+├── supabase/
+│   └── migrations/
+│       └── 001_indian_knowledge_base.sql
 ├── results/
 │   ├── README.md
 │   ├── evaluation_metrics.json
@@ -157,8 +174,11 @@ AI-Based-Crop-Disease-Detection/
     ├── README.md
     ├── test_app.py
     ├── test_database.py
+    ├── test_knowledge_base.py
+    ├── test_location.py
     ├── test_prediction.py
-    └── test_preprocessing.py
+    ├── test_preprocessing.py
+    └── test_supabase.py
 ```
 
 ---
@@ -202,7 +222,14 @@ python -m src.evaluate_model
 pytest -v
 ```
 
-### Step 7: Launch the Streamlit web application
+*(Latest verified run: `42 passed` across preprocessing, five-crop MobileNetV2 prediction & uncertainty checks, Rice BLB/Tungro disambiguation, Cotton 7-class category safety, SQLite/Supabase database & auth, location selector, CIBRC safety verification, bilingual reports, and Streamlit UI.)*
+
+### Step 7: Optional Supabase Cloud Migration
+
+1. Configure `.streamlit/secrets.toml` with `SUPABASE_URL` and your public/publishable `SUPABASE_KEY` (never use a service-role key in app code).
+2. Run `supabase/migrations/001_indian_knowledge_base.sql` in the Supabase Dashboard → SQL Editor to create `user_profiles`, `treatment_sources`, `disease_treatment_knowledge`, `pesticide_label_claims`, and `treatment_verification_log` with Row-Level Security.
+
+### Step 8: Launch the Streamlit web application
 
 ```powershell
 streamlit run app.py
@@ -210,56 +237,68 @@ streamlit run app.py
 
 ---
 
-## 11. Model Evaluation Results (Measured)
+## 11. Five-Crop Model Benchmark Results & Dataset Attributions
 
-All results below were measured directly on the **2,724 held-out test images** after two-stage MobileNetV2 training (8 head epochs at `lr=1e-3` + 4 fine-tuning epochs from layer `100` onward with `ReduceLROnPlateau` down to `5e-5`):
+All metrics below were measured directly on **held-out benchmark test splits** after SHA-256 deduplication and perceptual `dHash` group splitting (no cross-split leakage):
 
-| Metric | Measured Value |
-| :--- | :---: |
-| **Validation Accuracy** (separate `2,723`-image split) | **92.73%** (`val_loss: 0.2206`) |
-| **Held-Out Test Accuracy** (`2,724` unseen images) | **93.43%** (`test_loss: 0.2143`) |
-| **Macro Precision / Recall / F1-Score** | **92.97% / 91.24% / 91.81%** |
-| **Weighted Precision / Recall / F1-Score** | **93.75% / 93.43% / 93.36%** |
-
-- **Overfitting / Generalization Check:** Final training accuracy (`93.15%`), best validation accuracy (`92.73%`), and held-out test accuracy (`93.43%`) are closely aligned (validation–test difference `0.70%`), confirming strong generalization without overfitting.
-- Visual artifacts generated in `results/`:
-  - [Training & Validation Curves](results/training_curves.png)
-  - [Held-Out Test Confusion Matrix](results/confusion_matrix.png)
+| Crop | Dataset Source & Licence Attribution | Clean Images (`Train / Val / Test`) | Classes | Best Val Acc | Held-Out Test Acc | Macro F1 | Results Directory |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Tomato** | PlantVillage (`spMohanty/PlantVillage-Dataset`, Research/Public) | `18,146` (`12,699 / 2,723 / 2,724`) | `10` | `92.73%` | **`93.43%`** | `91.81%` | `results/` |
+| **Potato** | PlantVillage Potato Subset (Research/Public) | `2,152` (`1,506 / 322 / 324`) | `3` | `96.27%` | **`96.91%`** | `96.13%` | `results/potato/` |
+| **Chilli** *(Indian Hot Chilli)* | Mendeley `DOI: 10.17632/ymt8k9bjkn.3` (`CC BY 4.0`, Krishna River Basin, India) | `1,852` (`1,296 / 277 / 279`) | `6` | `97.11%` | **`96.77%`** | `95.39%` | `results/chilli/` |
+| **Rice** *(`RiceLeafBD`)* | Mendeley `DOI: 10.17632/kx9rx8p2mz.1` (`CC BY 4.0`, Rimi & Chowdhury) | `1,451` (`1,014 / 218 / 219`) | `4` | `88.53%` | **`85.84%`** | `86.13%` | `results/rice/` |
+| **Cotton** *(`SAR-CLD-2024`)* | Mendeley `DOI: 10.17632/b3jy2p6k8w.2` (`CC BY 4.0`, Bishshash et al.) | `2,132` (`1,492 / 321 / 319`) | `7` | `93.15%` | **`93.42%`** | `92.39%` | `results/cotton/` |
+| **Total** | **5 Audited Datasets** | **`25,733` Clean Images** | **`30`** | — | — | — | `results/` |
 
 ---
 
 ## 12. Application Screenshots
 
-Live UI verification can be launched locally with `streamlit run app.py` and screenshots stored in `screenshots/`. Evaluation plots generated from the trained model are available in `results/training_curves.png` and `results/confusion_matrix.png`.
+Live UI verification can be launched locally with `streamlit run app.py` and screenshots stored in `screenshots/`. Evaluation plots for all 5 crops (`training_curves.png`, `confusion_matrix.png`) are saved under `results/`.
 
 ---
 
-## 13. Limitations
+## 13. Limitations & Safety Disclaimer
 
-- Trained on PlantVillage images captured mostly against uniform studio backgrounds; real-world farm photographs with cluttered backgrounds, harsh shadows, or water droplets may receive lower confidence.
-- Closed-set 10-class softmax classifier: non-tomato leaves or non-plant objects will still be assigned to the closest tomato class.
-- Screening aid only — does not replace laboratory diagnostics or certified agronomist advice.
+- Benchmark held-out test accuracies (`85.84%–96.91%`) reflect audited public dataset splits (PlantVillage / Mendeley) and **must not be represented as guaranteed real-world farm accuracy** under uncontrolled lighting, background clutter, or regional cultivar variation.
+- Closed-set per-crop softmax classifiers: unlisted diseases (e.g., *Rice Blast*, *Rice Sheath Blight*, *Cotton Alternaria/Grey Mildew*) are unsupported and flagged with explicit warnings.
+- Screening & decision-support aid only — viral diseases cannot be cured by chemical sprays, non-infectious conditions block antimicrobial recommendations, and every major treatment should be confirmed with a local KVK or certified agricultural officer.
 
 ---
 
 ## 14. Future Enhancements
 
-- Expand `ACTIVE_CROPS` in `config.py` to support **Potato**, **Chilli / Bell Pepper**, and **Rice**.
+- Add an automated Stage-1 crop-routing classifier and out-of-distribution / non-leaf rejection model.
+- Expand Rice to cover **Rice Blast** and **Sheath Blight**, and collect wider field photographs for minority classes (`Cotton Leaf Variegation`, `Potato Healthy`, `Chilli Bacterial Spot`).
 - Integrate **Grad-CAM** lesion heatmaps for visual explainability on predictions.
-- Add field-captured leaf datasets and an out-of-distribution / non-leaf rejection threshold.
-- Export to **TensorFlow Lite** for offline mobile deployment with regional language support.
+- Export quantized **TensorFlow Lite** weights for offline mobile deployment.
 
 ---
 
 ## 15. References
 
 1. Hughes, D. P., & Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics.* ([PlantVillage GitHub](https://github.com/spMohanty/PlantVillage-Dataset))
-2. Sandler, M., Howard, A., Zhu, M., Zhmoginov, A., & Chen, L.-C. (2018). *MobileNetV2: Inverted Residuals and Linear Bottlenecks.* CVPR.
-3. TensorFlow & Keras Documentation: [https://www.tensorflow.org/](https://www.tensorflow.org/)
-4. Streamlit Documentation: [https://docs.streamlit.io/](https://docs.streamlit.io/)
+2. Rimi, S. A., & Chowdhury, M. J. U. *RiceLeafBD: A Real-Field Image Dataset for Rice Leaf Disease Detection and Classification in Bangladesh.* Mendeley Data (`DOI: 10.17632/kx9rx8p2mz.1`, `CC BY 4.0`).
+3. Bishshash, P. et al. *SAR-CLD-2024: A Comprehensive Dataset for Cotton Leaf Disease Detection.* Mendeley Data (`DOI: 10.17632/b3jy2p6k8w.2`, `CC BY 4.0`).
+4. Krishna River Basin Indian Hot Chilli Leaf Dataset. Mendeley Data (`DOI: 10.17632/ymt8k9bjkn.3`, `CC BY 4.0`).
+5. Sandler, M. et al. (2018). *MobileNetV2: Inverted Residuals and Linear Bottlenecks.* CVPR.
+6. Official Indian Agricultural Authorities: **ICAR**, **ICAR-CICR**, **ICAR-NRIIPM**, **TNAU Agritech Portal**, and **PPQS / CIBRC** (`Major Uses of Pesticides as on 30.09.2026`).
 
 ---
 
-## 16. License
+## 16. Project Documentation Directory
+
+- [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) — Clean final directory tree & role of each folder
+- [FIVE_CROP_MODEL_SUMMARY.md](FIVE_CROP_MODEL_SUMMARY.md) — Unified 5-crop architecture, 30 classes, dataset licences, benchmark metrics, and limitations
+- [PROJECT_COMPLETION_TRACKER.md](PROJECT_COMPLETION_TRACKER.md) — Audit tracker with verified completion evidence (`42/42` pytest checks)
+- [CLEANUP_REPORT.md](CLEANUP_REPORT.md) — Complete log of files moved, archived, and removed during cleanup
+- [docs/datasets/](docs/datasets/) — Rice & Cotton dataset audits (`RICE_DATASET_AUDIT.md`, `COTTON_DATASET_AUDIT.md`)
+- [docs/models/](docs/models/) — Cotton model evaluation & classification reports
+- [docs/agricultural_safety/](docs/agricultural_safety/) — Official Indian sources, CIBRC pesticide verification rules, and Cotton KB/safety reports
+- [docs/architecture/](docs/architecture/) — State/District selector & Supabase SQL schema docs
+
+---
+
+## 17. License
 
 Released under the **MIT License** for academic and educational use.

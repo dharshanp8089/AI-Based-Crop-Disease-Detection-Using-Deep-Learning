@@ -318,6 +318,514 @@ DISEASE_DATABASE: dict[str, dict[str, Any]] = {
             "Confirm with an agricultural extension lab."
         ),
     },
+    "Potato___healthy": {
+        "display_name": "Potato Healthy",
+        "crop": "Potato",
+        "is_healthy": True,
+        "pathogen_or_cause": "None detected (normal healthy potato foliage)",
+        "description": (
+            "The potato leaf appears healthy with uniform green coloration and no "
+            "concentric blight lesions or water-soaked necrotic patches."
+        ),
+        "symptoms": [
+            "Uniform green leaflets with intact margins and normal turgor.",
+            "No dark concentric target rings or white downy sporulation underneath.",
+        ],
+        "preventive_measures": [
+            "Plant certified disease-free seed tubers from approved sources.",
+            "Maintain well-drained ridges and proper earthing-up to shield tubers.",
+            "Follow weather advisories for early/late blight during cool humid spells.",
+        ],
+        "management_recommendations": [
+            "Continue weekly AESA field scouting and balanced NPK + potassium nutrition.",
+        ],
+        "expert_note": (
+            "Preliminary AI screening only. Continue routine inspection especially during cool, foggy weather."
+        ),
+    },
+    "Potato___Early_blight": {
+        "display_name": "Potato Early Blight",
+        "crop": "Potato",
+        "is_healthy": False,
+        "pathogen_or_cause": "Fungus (Alternaria solani)",
+        "description": (
+            "Early blight causes angular brown-to-black necrotic leaf spots with concentric rings, "
+            "reducing photosynthetic leaf area and tuber yield."
+        ),
+        "symptoms": [
+            "Small brown-to-black angular/oval lesions starting on older lower leaves.",
+            "Characteristic concentric target-board rings often bordered by yellowing.",
+            "Progressive lower-leaf drying and defoliation.",
+        ],
+        "preventive_measures": [
+            "Use certified disease-free seed tubers and practice 2–3 year rotation.",
+            "Maintain balanced nitrogen and potassium fertilization to avoid premature stress.",
+            "Remove and destroy infected crop residues after harvest.",
+        ],
+        "management_recommendations": [
+            "General prevention: avoid nutrient stress and overhead irrigation on lower foliage.",
+            "Expert-approved treatment: follow current CIBRC-approved fungicides and consult your local KVK.",
+        ],
+        "expert_note": (
+            "Confirm diagnosis with an agricultural officer before spraying and strictly observe PHI days."
+        ),
+    },
+    "Potato___Late_blight": {
+        "display_name": "Potato Late Blight",
+        "crop": "Potato",
+        "is_healthy": False,
+        "pathogen_or_cause": "Oomycete / Water Mold (Phytophthora infestans)",
+        "description": (
+            "Late blight is a fast-spreading, destructive disease favored by cool, humid, foggy weather "
+            "that can defoliate potato fields and rot underground tubers."
+        ),
+        "symptoms": [
+            "Water-soaked pale green lesions turning purple-brown to black on leaves and stems.",
+            "White downy sporulation visible on the lower leaf surface in cool, moist conditions.",
+            "Stems may blacken and snap; tubers develop reddish-brown firm rot.",
+        ],
+        "preventive_measures": [
+            "Plant ICAR-CPRI / TNAU locally adapted tolerant varieties (e.g., Kufri Jyoti / regional cultivars).",
+            "Make heavy ridges (earthing-up) and cut/kill haulms 2–3 weeks before harvest.",
+            "Ensure well-drained fields and sort out blighted tubers prior to storage.",
+        ],
+        "management_recommendations": [
+            "General prevention: act immediately on cool-humid blight forecasts and remove infected cull piles.",
+            "Expert-approved treatment: use only current CIBRC fungicides registered for Potato Late Blight.",
+        ],
+        "expert_note": (
+            "Late blight escalates rapidly in fog/rain. Consult your local KVK immediately at onset."
+        ),
+    },
+    "Chilli___Healthy_Leaf": {
+        "display_name": "Chilli Healthy Leaf",
+        "crop": "Chilli",
+        "is_healthy": True,
+        "pathogen_or_cause": "None detected (normal healthy Indian hot chilli foliage)",
+        "description": "The chilli leaf appears healthy with uniform green color and no necrotic spots, curling, or chlorosis.",
+        "symptoms": [
+            "Uniform green lamina without water-soaked spots, grey-centered lesions, or leaf curling.",
+        ],
+        "preventive_measures": [
+            "Raise seedlings under 40–50 mesh insect-proof nursery nets.",
+            "Install yellow/blue sticky traps and border barrier crops (maize/sorghum).",
+            "Use drip/root-zone irrigation and avoid consecutive chilli/onion plantings.",
+        ],
+        "management_recommendations": [
+            "Continue weekly AESA scouting for thrips, whiteflies, and early leaf spots.",
+        ],
+        "expert_note": "General preventive care only.",
+    },
+    "Chilli___Bacterial_Spot": {
+        "display_name": "Chilli Bacterial Spot",
+        "crop": "Chilli",
+        "is_healthy": False,
+        "pathogen_or_cause": "Infectious Bacterium (Xanthomonas vesicatoria)",
+        "description": "Water-soaked bacterial leaf spots that turn dark brown and necrotic, spreading quickly in warm rainy weather.",
+        "symptoms": [
+            "Small water-soaked angular leaf spots bounded by veins turning dark brown to black.",
+            "Premature leaf yellowing and defoliation under warm humid spells.",
+        ],
+        "preventive_measures": [
+            "Use certified pathogen-free seeds and destroy infected crop residues.",
+            "Avoid working in wet chilli rows and shift from sprinkler to root-zone irrigation.",
+        ],
+        "management_recommendations": [
+            "General prevention: isolate affected plants and practice non-solanaceous crop rotation.",
+            "Expert-approved treatment: follow only verified CIBRC bactericide/botanical labels with exact PHI.",
+        ],
+        "expert_note": "Do not confuse bacterial spots with fungal Cercospora spots or nutrient chlorosis; confirm with a KVK specialist.",
+    },
+    "Chilli___Cercospora_Leaf_Spot": {
+        "display_name": "Chilli Cercospora Leaf Spot",
+        "crop": "Chilli",
+        "is_healthy": False,
+        "pathogen_or_cause": "Infectious Fungus (Cercospora capsici)",
+        "description": "Fungal frog-eye leaf spot featuring circular spots with light grey centers and dark brown margins.",
+        "symptoms": [
+            "Circular spots with light grey centers and dark brown borders ('frog-eye' lesions) on leaves.",
+            "Spots coalesce and trigger premature leaf drop.",
+        ],
+        "preventive_measures": [
+            "Rotate crops away from chilli/tomato and destroy post-harvest debris.",
+            "Use clean seed and avoid overcrowding/high canopy humidity.",
+        ],
+        "management_recommendations": [
+            "General prevention: prune severely blighted lower leaves and sanitize bunds.",
+            "Expert-approved treatment: follow verified CIBRC fungicides with exact PHI.",
+        ],
+        "expert_note": "Cercospora leaf spot can visually resemble bacterial spot or early viral yellowing; confirm with your local KVK.",
+    },
+    "Chilli___Curl_Virus": {
+        "display_name": "Chilli Curl Virus",
+        "crop": "Chilli",
+        "is_healthy": False,
+        "pathogen_or_cause": "Infectious Virus (Chilli Leaf Curl Begomovirus — Whitefly-transmitted)",
+        "description": "Viral disease causing upward/downward leaf curling, puckering, shortened internodes, and flower/fruit drop.",
+        "symptoms": [
+            "Severely curled, crinkled, small deformed leaves with shortened internodes and bushy stunting.",
+            "Flower buds drop and pollen viability drops sharply.",
+        ],
+        "preventive_measures": [
+            "Raise seedlings under 40–50 mesh nylon net and use maize/sorghum barrier borders.",
+            "Rogue out (uproot and bury/burn) virus-infected plants early and install sticky traps.",
+        ],
+        "management_recommendations": [
+            "Viral diseases have NO direct chemical cure; do not spray fungicides for a virus.",
+            "Manage insect vectors only when threshold is crossed using verified CIBRC labels.",
+        ],
+        "expert_note": "Chilli leaf curling can also result from thrips or broad mites; verify vector cause with your KVK before spraying.",
+    },
+    "Chilli___Nutrition_Deficiency": {
+        "display_name": "Chilli Nutrition Deficiency",
+        "crop": "Chilli",
+        "is_healthy": False,
+        "pathogen_or_cause": "Non-infectious Abiotic / Nutrient Stress (NOT a pathogen)",
+        "description": "Physiological yellowing, interveinal chlorosis, or leaf margin scorching caused by soil nutrient imbalance or uptake stress.",
+        "symptoms": [
+            "Uniform or interveinal chlorosis, pale leaves, or marginal scorching without fungal spores or water-soaked bacterial ooze.",
+        ],
+        "preventive_measures": [
+            "Conduct soil and leaf tissue testing to identify exact N, K, Mg, Fe, or Zn deficiency.",
+            "Apply balanced FYM + soil-test-based fertilizers and maintain consistent soil moisture.",
+        ],
+        "management_recommendations": [
+            "DO NOT apply fungicides, bactericides, or antibiotics — this is non-infectious nutrient stress.",
+            "Consult your local KVK for crop-stage micronutrient or fertigation schedules.",
+        ],
+        "expert_note": "Antimicrobial sprays cannot fix nutrient deficiencies and waste farmer resources.",
+    },
+    "Chilli___White_spot": {
+        "display_name": "Chilli White Spot",
+        "crop": "Chilli",
+        "is_healthy": False,
+        "pathogen_or_cause": "Foliar Lesion / White Spot Condition (Verify cause via KVK inspection)",
+        "description": "Pale whitish foliar spots/bleaching whose exact biotic vs. abiotic cause requires local field confirmation.",
+        "symptoms": [
+            "Small whitish-pale spots or stippled bleached patches across the leaf surface.",
+        ],
+        "preventive_measures": [
+            "Inspect leaf undersides for sucking pests (thrips/mites) or sunscald stress.",
+            "Maintain balanced irrigation and clean field hygiene.",
+        ],
+        "management_recommendations": [
+            "No CIBRC chemical spray is verified specifically for generic Chilli White Spot; consult your local KVK.",
+        ],
+        "expert_note": "Confirm whether white spots are thrips feeding scars, powdery mildew onset, or abiotic sunscald before spraying.",
+    },
+    "Rice___Bacterial_Leaf_Blight": {
+        "display_name": "Rice Bacterial Leaf Blight",
+        "crop": "Rice",
+        "is_healthy": False,
+        "pathogen_or_cause": "Bacterium (Xanthomonas oryzae pv. oryzae)",
+        "description": (
+            "A serious bacterial vascular disease of paddy causing seedling wilt (kresek) and long straw-yellow "
+            "marginal leaf streaks in warm, humid monsoon conditions."
+        ),
+        "symptoms": [
+            "Water-soaked translucent stripes along leaf margins with wavy edges.",
+            "Lesions elongate, turn yellow to straw-white, and dry out; milky bacterial ooze may appear at dawn.",
+            "Can be confused visually with Rice Tungro Virus in field photos; verify field symptoms carefully.",
+        ],
+        "preventive_measures": [
+            "Grow TNAU/ICAR resistant varieties and use disease-free certified seed.",
+            "Avoid excess nitrogen top-dressing and drain standing water during outbreaks.",
+            "Remove weed hosts and rice stubbles from bunds.",
+        ],
+        "management_recommendations": [
+            "Seedling root dip / foliar bio-control with verified CIBRC Pseudomonas fluorescens 2.0% AS or Bacillus subtilis 2.0% AS.",
+            "Verified Rice Blast & Sheath Blight are unsupported by this 4-class Rice model — verify severe outbreaks at your local KVK.",
+        ],
+        "expert_note": "Distinct from Rice Tungro Virus (no bacterial ooze in Tungro) and Rice Blast (diamond-shaped lesions — unsupported here).",
+    },
+    "Rice___Brown_Spot": {
+        "display_name": "Rice Brown Spot",
+        "crop": "Rice",
+        "is_healthy": False,
+        "pathogen_or_cause": "Fungus (Helminthosporium oryzae / Bipolaris oryzae; Teleomorph: Cochliobolus miyabeanus)",
+        "description": (
+            "A fungal disease closely linked to nutrient-deficient or moisture-stressed paddy soils, forming sesame-seed "
+            "brown oval spots with yellow halos on leaves and glumes."
+        ),
+        "symptoms": [
+            "Small dark-brown dots enlarging into oval or sesame-seed shaped lesions with light centers and yellow halos.",
+            "Severe infection causes leaf scorching and dark velvety discoloration on panicles/grains.",
+        ],
+        "preventive_measures": [
+            "Correct potassium, zinc, and nitrogen soil deficiencies based on soil testing.",
+            "Treat healthy seed before sowing and avoid moisture stress.",
+        ],
+        "management_recommendations": [
+            "Prioritize balanced soil fertility and seed hygiene alongside CIBRC-registered Rice Brown Spot fungicides.",
+            "Note: Rice Blast and Sheath Blight are unsupported by the current 4-class Rice model.",
+        ],
+        "expert_note": "Persistent Brown Spot often signals underlying nutrient deficiency or poor soil health; verify soil status with your KVK.",
+    },
+    "Rice___Healthy_Leaf": {
+        "display_name": "Rice Healthy Leaf",
+        "crop": "Rice",
+        "is_healthy": True,
+        "pathogen_or_cause": "None (Healthy Paddy Foliage)",
+        "description": "No Bacterial Leaf Blight streaks, Brown Spot halos, or Tungro orange-yellowing detected on the scanned leaf.",
+        "symptoms": [
+            "Clean green paddy leaf blade without wavy marginal blighting, sesame spots, or tip-downward yellowing.",
+        ],
+        "preventive_measures": [
+            "Maintain weekly Agro-Ecosystem Analysis (AESA) scouting and balanced NPK + Zn nutrition.",
+            "Note: Rice Blast and Sheath Blight are outside the current 4-class Rice model — inspect base stems and upper leaves visually.",
+        ],
+        "management_recommendations": [
+            "No bactericide, fungicide, or vector spray is required for healthy foliage.",
+        ],
+        "expert_note": "Healthy screening is limited to the 4 supported Rice classes (BLB, Brown Spot, Healthy, Tungro Virus).",
+    },
+    "Rice___Tungro_Virus": {
+        "display_name": "Rice Tungro Virus",
+        "crop": "Rice",
+        "is_healthy": False,
+        "pathogen_or_cause": "Viral Complex (Rice Tungro Bacilliform Virus + Rice Tungro Spherical Virus; Vector: Green Leafhopper)",
+        "description": (
+            "A destructive viral disease complex transmitted by Green Leafhoppers (Nephotettix virescens). "
+            "There is NO direct chemical cure for virus-infected rice hills."
+        ),
+        "symptoms": [
+            "Yellow to orange-yellow leaf discoloration starting from leaf tips and progressing downward.",
+            "Pronounced plant stunting, reduced tillering, and delayed incomplete panicle emergence.",
+            "Can overlap visually with Bacterial Leaf Blight yellowing in field images; lacks bacterial dew ooze.",
+        ],
+        "preventive_measures": [
+            "No chemical cures viral infection — rogue infected hills gently after controlling leafhopper vectors.",
+            "Synchronize planting across neighboring fields and clear grassy weed hosts around bunds.",
+        ],
+        "management_recommendations": [
+            "Use iodine-potassium iodide morning leaf streak screening with local extension staff or KVK to confirm Tungro vs. BLB or N-deficiency.",
+            "Apply CIBRC-registered Green Leafhopper vector insecticides only when ETL is exceeded.",
+        ],
+        "expert_note": "Viral disease — DO NOT apply fungicides or antibiotics claiming a viral cure; focus strictly on resistant varieties, roguing, and vector management.",
+    },
+    "Cotton___Bacterial_Blight": {
+        "display_name": "Cotton Bacterial Blight",
+        "display_name_ta": "பருத்தி பாக்டீரியா இலை கருகல்",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "infectious_bacterial",
+        "pathogen_or_cause": "Infectious Bacterium (Xanthomonas citri pv. malvacearum)",
+        "pathogen_or_cause_ta": "தொற்று பாக்டீரியா (Xanthomonas citri pv. malvacearum)",
+        "description": (
+            "Infectious bacterial leaf spot / angular leaf spot causing water-soaked vein-delimited angular "
+            "lesions that turn dark brown-black and may progress to vein blight and black arm symptoms."
+        ),
+        "description_ta": (
+            "இலை நரம்புகளுக்கு இடையே நீர் கோர்த்த கோணப் புள்ளிகளை உருவாக்கி கரும்பழுப்பு நிறமாக மாற்றும் "
+            "தொற்று பாக்டீரியா நோய்."
+        ),
+        "symptoms": [
+            "Water-soaked translucent angular spots bounded by small leaf veins.",
+            "Lesions darken to reddish-brown/black along veins (vein blight) and cause premature shedding.",
+        ],
+        "symptoms_ta": [
+            "சிறிய இலை நரம்புகளுக்கு இடையே நீர் கோர்த்த கோணப் புள்ளிகள் தோன்றும்.",
+            "புள்ளிகள் கரும்பழுப்பு/கருப்பு நிறமாக மாறி இலை உதிர்வை ஏற்படுத்தும்.",
+        ],
+        "preventive_measures": [
+            "Sow acid-delinted disease-free certified seed and practice 2–3 year crop rotation.",
+            "Avoid overhead sprinkler irrigation and working in wet cotton canopies.",
+        ],
+        "management_recommendations": [
+            "No CIBRC chemical label claim has been activated for Cotton yet; consult your local KVK before spraying.",
+        ],
+        "expert_note": "Infectious bacterial disease — fungicides for fungal spots do not control bacteria.",
+    },
+    "Cotton___Curl_Virus": {
+        "display_name": "Cotton Curl Virus",
+        "display_name_ta": "பருத்தி இலை சுருள் வைரஸ்",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "infectious_viral",
+        "pathogen_or_cause": "Viral Disease (Cotton Leaf Curl Virus complex; Whitefly vector Bemisia tabaci)",
+        "pathogen_or_cause_ta": "வைரஸ் நோய் (வெள்ளை ஈ மூலம் பரவும் பருத்தி இலை சுருள் வைரஸ்)",
+        "description": (
+            "A serious viral disease transmitted by whiteflies causing upward/downward leaf curling, vein "
+            "thickening, and cup-shaped enations. There is NO direct chemical cure for virus-infected plants."
+        ),
+        "description_ta": (
+            "வெள்ளை ஈ மூலம் பரவும் வைரஸ் நோய்; இலை சுருட்டுதல் மற்றும் நரம்பு தடித்தலை ஏற்படுத்தும். "
+            "வைரஸ் தாக்கிய செடிகளுக்கு நேரடி இரசாயனக் குணப்படுத்தும் மருந்து இல்லை."
+        ),
+        "symptoms": [
+            "Upward or downward cupping/curling of young leaves with darkened thickened veins.",
+            "Leaf-like outgrowths (enations) on leaf undersides and stunted plant growth.",
+        ],
+        "symptoms_ta": [
+            "இளம் இலைகள் மேல் அல்லது கீழ்நோக்கி சுருண்டு நரம்புகள் தடித்து அடர் பச்சையாகத் தோன்றும்.",
+            "இலையின் அடிப்பகுதியில் சிறிய வளர்ச்சிகள் மற்றும் செடி வளர்ச்சி குன்றுதல் ஏற்படும்.",
+        ],
+        "preventive_measures": [
+            "No chemical cures viral infection — rogue infected plants and clear weed hosts (Abutilon/Sida).",
+            "Monitor whiteflies with yellow sticky traps and grow CLCuV-tolerant hybrids.",
+        ],
+        "management_recommendations": [
+            "Cotton CIBRC whitefly vector labels are pending review; confirm ETL and vector management with KVK.",
+        ],
+        "expert_note": "Viral disease — DO NOT spray fungicides or antibiotics claiming a direct viral cure.",
+    },
+    "Cotton___Healthy_Leaf": {
+        "display_name": "Cotton Healthy Leaf",
+        "display_name_ta": "ஆரோக்கியமான பருத்தி இலை",
+        "crop": "Cotton",
+        "is_healthy": True,
+        "condition_category": "healthy",
+        "pathogen_or_cause": "None (Healthy Cotton Foliage)",
+        "pathogen_or_cause_ta": "எதுவுமில்லை (ஆரோக்கியமான பருத்தி இலை)",
+        "description": "Healthy green cotton leaf without bacterial lesions, curl virus symptoms, jassid hopperburn, reddening, or herbicide cupping.",
+        "description_ta": "நோய் புள்ளிகள், இலை சுருட்டுதல், தத்துப்பூச்சி சேதம் அல்லது சிவத்தல் இல்லாத ஆரோக்கியமான பருத்தி இலை.",
+        "symptoms": [
+            "Uniform healthy green lamina with normal palmate lobes and intact veins.",
+        ],
+        "symptoms_ta": [
+            "சீரான பச்சை நிறம் மற்றும் இயல்பான நரம்புகளுடன் கூடிய ஆரோக்கியமான இலை.",
+        ],
+        "preventive_measures": [
+            "Continue weekly AESA scouting for sucking pests, balanced nutrition, and field hygiene.",
+        ],
+        "management_recommendations": [
+            "No treatment required — avoid prophylactic sprays to preserve natural enemies.",
+        ],
+        "expert_note": "Healthy cotton foliage; no chemical treatment is required.",
+    },
+    "Cotton___Herbicide_Growth_Damage": {
+        "display_name": "Cotton Herbicide Growth Damage",
+        "display_name_ta": "பருத்தி களைக்கொல்லி வளர்ச்சிப் பாதிப்பு",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "abiotic_chemical_injury",
+        "pathogen_or_cause": "Abiotic Chemical Injury (Hormonal / Phenoxy or Drift Herbicide Phytotoxicity)",
+        "pathogen_or_cause_ta": "உயிரற்ற இரசாயனப் பாதிப்பு (களைக்கொல்லி காற்றுப் பரவல் / தவறான தெளிப்பு)",
+        "description": (
+            "Non-infectious abiotic leaf distortion caused by accidental herbicide spray drift (such as 2,4-D) "
+            "or contaminated sprayer tanks, producing strapped, fan-shaped, or parallel-veined leaves."
+        ),
+        "description_ta": (
+            "களைக்கொல்லி மருந்து காற்றில் அடித்து வருவதாலோ அல்லது சுத்தமற்ற தெளிப்பான் மூலமோ ஏற்படும் "
+            "தொற்றற்ற வளர்ச்சிப் பாதிப்பு; இலைகள் குறுகலாகவும் விசிறி வடிவிலும் மாறும்."
+        ),
+        "symptoms": [
+            "Strapping, leaf narrowing, elongated finger-like lobes, and parallel venation distortion.",
+            "Distinguished from Curl Virus by strapped leaf margins and absence of leaf-underside enations.",
+        ],
+        "symptoms_ta": [
+            "இலைகள் குறுகி விரல் போல் நீண்டும், நரம்புகள் இணையான வடிவிலும் உருமாறும்.",
+            "வைரஸ் சுருட்டலில் உள்ள அடிப்பகுதி தடிப்பு இதில் இருக்காது.",
+        ],
+        "preventive_measures": [
+            "Dedicate separate sprayers for herbicides or triple-rinse tanks thoroughly before cotton sprays.",
+            "Avoid spraying non-selective or auxin herbicides near cotton during windy hours.",
+        ],
+        "management_recommendations": [
+            "Non-infectious chemical injury — DO NOT spray fungicides or bactericides.",
+            "Provide light irrigation and foliar nutrition support if growing point remains viable; confirm via KVK.",
+        ],
+        "expert_note": "Abiotic injury — antimicrobial pesticides are ineffective and must not be applied.",
+    },
+    "Cotton___Leaf_Hopper_Jassids": {
+        "display_name": "Cotton Leaf Hopper (Jassids)",
+        "display_name_ta": "பருத்தி தத்துப்பூச்சி (ஜாசிட்) சேதம்",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "insect_pest_damage",
+        "pathogen_or_cause": "Sucking Insect Pest Damage (Cotton Leafhopper / Jassid — Amrasca biguttula biguttula)",
+        "pathogen_or_cause_ta": "சாறு உறிஞ்சும் பூச்சித் தாக்குதல் (பருத்தி பச்சைத் தத்துப்பூச்சி)",
+        "description": (
+            "Sap-sucking insect damage where leafhoppers feed on leaf undersides, causing marginal yellowing, "
+            "downward cupping, and brick-red hopperburn necrosis."
+        ),
+        "description_ta": (
+            "இலையின் அடிப்பகுதியில் தத்துப்பூச்சிகள் சாறு உறிஞ்சுவதால் இலை விளிம்புகள் மஞ்சளாகி கீழ்நோக்கி "
+            "வளைந்து செங்கல்-சிவப்பு நிறத்தில் கருகும்."
+        ),
+        "symptoms": [
+            "Pale yellowing along leaf margins turning brick-red to brown (hopperburn) with downward curling.",
+            "Wedge-shaped green nymphs/adults moving sideways on lower leaf surfaces.",
+        ],
+        "symptoms_ta": [
+            "இலை விளிம்புகள் மஞ்சளாகி கீழ்நோக்கி மடிந்து செங்கல்-சிவப்பு நிறத்தில் காய்ந்துவிடும்.",
+            "இலையின் அடிப்பகுதியில் பக்கவாட்டில் நகரும் சிறிய பச்சைத் தத்துப்பூச்சிகள் காணப்படும்.",
+        ],
+        "preventive_measures": [
+            "Prefer hairy/jassid-tolerant cotton hybrids and conserve coccinellid/chrysoperla predators.",
+            "Scout 20 plants/acre; avoid excess nitrogen that invites sap-sucking pests.",
+        ],
+        "management_recommendations": [
+            "Confirm nymph count against state ETL (~2 nymphs/leaf) before interventions; Cotton CIBRC labels await approval.",
+        ],
+        "expert_note": "Insect pest injury (not a fungal/bacterial infection); fungicides will not stop hopperburn.",
+    },
+    "Cotton___Leaf_Redding": {
+        "display_name": "Cotton Leaf Redding (Reddening)",
+        "display_name_ta": "பருத்தி இலை சிவப்பு நோய் (லால்யா)",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "physiological_condition",
+        "pathogen_or_cause": "Physiological Condition (Nutrient imbalance / Mg-N-K stress, waterlogging, cool night stress, or severe jassid feeding — requires diagnosis)",
+        "pathogen_or_cause_ta": "உடலியல் நிலை (மக்னீசியம்/தழைச்சத்து குறைபாடு, நீர் தேக்கம், குளிர் அல்லது தத்துப்பூச்சி அழுத்தம் — கள ஆய்வு தேவை)",
+        "description": (
+            "Physiological anthocyanin reddening (often called Lalya) across mature cotton leaves triggered by "
+            "magnesium/nitrogen/potassium deficiency, root waterlogging, boll-load demand, or sucking-pest stress."
+        ),
+        "description_ta": (
+            "மக்னீசியம்/தழைச்சத்து/சாம்பல் சத்துக் குறைபாடு, வேர் நீர் தேக்கம், காய்ப்பிடிப்பு அழுத்தம் "
+            "அல்லது பூச்சித் தாக்குதலால் இலைகளில் ஏற்படும் சிவப்பு நிறமாற்றம்; துல்லியக் கள ஆய்வு தேவை."
+        ),
+        "symptoms": [
+            "Bronze to bright crimson-red discoloration spreading between veins from leaf margins inward.",
+            "Often prominent on older leaves during peak boll development.",
+        ],
+        "symptoms_ta": [
+            "இலை விளிம்புகளிலிருந்து உள்நோக்கி நரம்புகளுக்கு இடையே வெண்கல-சிவப்பு நிறமாற்றம் தோன்றும்.",
+            "காய் பிடிக்கும் பருவத்தில் முதிர்ந்த இலைகளில் அதிகம் காணப்படும்.",
+        ],
+        "preventive_measures": [
+            "Ensure proper field drainage and balanced NPK + Magnesium / micronutrient nutrition via soil test.",
+            "Inspect leaf undersides to rule out severe jassid/mite damage triggering anthocyanin buildup.",
+        ],
+        "management_recommendations": [
+            "Physiological condition requiring soil, moisture, and pest diagnosis at your local KVK rather than blind fungicide sprays.",
+        ],
+        "expert_note": "Physiological condition — diagnose underlying nutritional, drainage, or sucking-pest trigger before applying chemicals.",
+    },
+    "Cotton___Leaf_Variegation": {
+        "display_name": "Cotton Leaf Variegation",
+        "display_name_ta": "பருத்தி இலை நிறமாற்றத் திட்டு (வரித் தோற்றம்)",
+        "crop": "Cotton",
+        "is_healthy": False,
+        "condition_category": "variegation_condition",
+        "pathogen_or_cause": "Leaf Variegation Pattern (Genetic chimerism, physiological chlorophyll/nutrient stress, or stress-related sectoring — do not assume infectious)",
+        "pathogen_or_cause_ta": "இலை நிறத் திட்டு நிலை (மரபணு மாறுபாடு, பச்சையம்/ஊட்டச்சத்து குறைபாடு அல்லது அழுத்தம் — தொற்று நோயாகக் கருத வேண்டாம்)",
+        "description": (
+            "Irregular white, cream, or pale-yellow sectors and mottling on cotton leaves. Often non-infectious "
+            "(genetic variegation or physiological/trace-element stress); do NOT assume infectious spread without lab/KVK confirmation."
+        ),
+        "description_ta": (
+            "பருத்தி இலைகளில் வெள்ளை, வெளிர் மஞ்சள் அல்லது பச்சையமற்ற திட்டுகள் காணப்படும் நிலை. "
+            "பெரும்பாலும் தொற்றற்ற மரபணு அல்லது ஊட்டச்சத்து காரணமாக இருக்கலாம்; உறுதி செய்யாமல் மருந்து தெளிக்க வேண்டாம்."
+        ),
+        "symptoms": [
+            "Patchy pale-yellow, white, or light-green variegated sectors contrasting against normal green blade areas.",
+            "Limited test support (only 17 held-out test images in SAR-CLD-2024); verify carefully in the field.",
+        ],
+        "symptoms_ta": [
+            "பச்சை இலைப் பரப்பில் வெளிர் மஞ்சள் அல்லது வெள்ளை நிறத் திட்டுகள் காணப்படும்.",
+            "தரவுத்தொகுப்பில் குறைந்த சோதனை மாதிரிகள் (17 படங்கள்) உள்ளதால் களத்தில் நேரடியாக உறுதி செய்யவும்.",
+        ],
+        "preventive_measures": [
+            "Observe whether symptoms spread plant-to-plant or remain restricted to isolated sectors/branches.",
+            "Maintain balanced micronutrient availability and record insect vector presence.",
+        ],
+        "management_recommendations": [
+            "Do NOT assume infectious fungal or bacterial disease; seek KVK visual inspection before any chemical application.",
+        ],
+        "expert_note": "Treat as non-infectious physiological/variegation finding unless KVK confirms an active biotic/viral cause.",
+    },
 }
 
 DEFAULT_DISEASE_INFO: dict[str, Any] = {
@@ -342,22 +850,32 @@ DEFAULT_DISEASE_INFO: dict[str, Any] = {
 }
 
 
-def get_disease_info(raw_label: str) -> dict[str, Any]:
+def get_disease_info(raw_label: str, language: str = "en") -> dict[str, Any]:
     """
-    Retrieve disease information by raw PlantVillage folder label or display name.
-    Returns a copy of the matched record or a safe fallback if unlisted.
+    Retrieve disease information by raw dataset label or display name.
+    Supports optional bilingual fields (language='ta' or 'en') with safe fallback.
     """
+    matched: dict[str, Any] | None = None
     if raw_label in DISEASE_DATABASE:
-        return dict(DISEASE_DATABASE[raw_label])
+        matched = dict(DISEASE_DATABASE[raw_label])
+    else:
+        normalized_query = raw_label.strip().lower()
+        for key, info in DISEASE_DATABASE.items():
+            if (
+                key.lower() == normalized_query
+                or info["display_name"].lower() == normalized_query
+            ):
+                matched = dict(info)
+                break
 
-    normalized_query = raw_label.strip().lower()
-    for key, info in DISEASE_DATABASE.items():
-        if (
-            key.lower() == normalized_query
-            or info["display_name"].lower() == normalized_query
-        ):
-            return dict(info)
+    if matched is None:
+        fallback = dict(DEFAULT_DISEASE_INFO)
+        fallback["display_name"] = raw_label.replace("___", " ").replace("_", " ")
+        return fallback
 
-    fallback = dict(DEFAULT_DISEASE_INFO)
-    fallback["display_name"] = raw_label.replace("___", " ").replace("_", " ")
-    return fallback
+    if language == "ta":
+        for field in ("display_name", "pathogen_or_cause", "description", "symptoms"):
+            ta_key = f"{field}_ta"
+            if matched.get(ta_key):
+                matched[field] = matched[ta_key]
+    return matched

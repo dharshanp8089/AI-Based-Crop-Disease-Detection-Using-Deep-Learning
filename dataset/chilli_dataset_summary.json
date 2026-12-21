@@ -1,0 +1,91 @@
+{
+  "crop": "Chilli (Indian Hot Chilli \u2014 Capsicum annuum)",
+  "audited_at": "2026-12-18 17:42:41",
+  "source_doi": "10.17632/ymt8k9bjkn.3",
+  "licence": "CC BY 4.0",
+  "discovered_classes": [
+    "Bacterial Spot",
+    "Cercospora Leaf Spot",
+    "Curl Virus",
+    "Healthy Leaf",
+    "Nutrition Deficiency",
+    "White spot"
+  ],
+  "num_classes": 6,
+  "total_raw_files": 1856,
+  "extracted_size_mb": 503.1,
+  "corrupt_images_removed": 0,
+  "blank_images_removed": 0,
+  "blurry_warnings_count": 6,
+  "median_blur_score": 449.4,
+  "sample_resolutions": [
+    "1000x1000"
+  ],
+  "exact_duplicates_removed": 9,
+  "total_clean_images": 1847,
+  "near_duplicate_groups": 1400,
+  "disjoint_group_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "class_imbalance_ratio_max_min": 2.94,
+  "split_counts": {
+    "train": 1291,
+    "val": 277,
+    "test": 279
+  },
+  "per_class_raw_counts": {
+    "Bacterial Spot": 156,
+    "Cercospora Leaf Spot": 180,
+    "Curl Virus": 423,
+    "Healthy Leaf": 458,
+    "Nutrition Deficiency": 444,
+    "White spot": 195
+  },
+  "per_class_split_counts": {
+    "Bacterial Spot": {
+      "test": 23,
+      "train": 106,
+      "val": 23
+    },
+    "Cercospora Leaf Spot": {
+      "test": 27,
+      "train": 123,
+      "val": 25
+    },
+    "Curl Virus": {
+      "test": 64,
+      "train": 295,
+      "val": 64
+    },
+    "Healthy Leaf": {
+      "test": 69,
+      "train": 320,
+      "val": 69
+    },
+    "Nutrition Deficiency": {
+      "test": 68,
+      "train": 310,
+      "val": 66
+    },
+    "White spot": {
+      "test": 28,
+      "train": 137,
+      "val": 30
+    }
+  },
+  "corrupt_samples": [],
+  "blank_samples": [],
+  "exact_duplicate_samples": [
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Bacterial Spot\\Bacterial Spot00150.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Bacterial Spot\\Bacterial Spot00152.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Bacterial Spot\\Bacterial Spot00154.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Bacterial Spot\\Bacterial Spot00156.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00176.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00177.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00178.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00179.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00180.JPG"
+  ]
+}

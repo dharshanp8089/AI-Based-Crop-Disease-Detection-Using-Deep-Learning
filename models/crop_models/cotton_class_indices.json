@@ -1,0 +1,87 @@
+{
+  "num_classes": 7,
+  "class_to_index": {
+    "Cotton___Bacterial_Blight": 0,
+    "Cotton___Curl_Virus": 1,
+    "Cotton___Healthy_Leaf": 2,
+    "Cotton___Herbicide_Growth_Damage": 3,
+    "Cotton___Leaf_Hopper_Jassids": 4,
+    "Cotton___Leaf_Redding": 5,
+    "Cotton___Leaf_Variegation": 6
+  },
+  "index_to_class": {
+    "0": "Cotton___Bacterial_Blight",
+    "1": "Cotton___Curl_Virus",
+    "2": "Cotton___Healthy_Leaf",
+    "3": "Cotton___Herbicide_Growth_Damage",
+    "4": "Cotton___Leaf_Hopper_Jassids",
+    "5": "Cotton___Leaf_Redding",
+    "6": "Cotton___Leaf_Variegation"
+  },
+  "class_details": {
+    "Cotton___Bacterial_Blight": {
+      "index": 0,
+      "crop": "Cotton",
+      "display_name": "Cotton Bacterial Blight",
+      "original_folder": "Bacterial Blight",
+      "condition_category": "infectious_bacterial",
+      "is_infectious": true,
+      "safety_note": "Infectious bacterial disease (Xanthomonas citri pv. malvacearum); verify before input use."
+    },
+    "Cotton___Curl_Virus": {
+      "index": 1,
+      "crop": "Cotton",
+      "display_name": "Cotton Curl Virus",
+      "original_folder": "Curl Virus",
+      "condition_category": "infectious_viral",
+      "is_infectious": true,
+      "viral_direct_chemical_cure": false,
+      "safety_note": "Viral disease (Cotton Leaf Curl Virus); NO direct chemical cure. Manage whitefly vectors and rogue infected plants."
+    },
+    "Cotton___Healthy_Leaf": {
+      "index": 2,
+      "crop": "Cotton",
+      "display_name": "Cotton Healthy Leaf",
+      "original_folder": "Healthy Leaf",
+      "condition_category": "healthy",
+      "is_infectious": false,
+      "safety_note": "Healthy cotton foliage; no chemical or therapeutic treatment required."
+    },
+    "Cotton___Herbicide_Growth_Damage": {
+      "index": 3,
+      "crop": "Cotton",
+      "display_name": "Cotton Herbicide Growth Damage",
+      "original_folder": "Herbicide Growth Damage",
+      "condition_category": "abiotic_chemical_injury",
+      "is_infectious": false,
+      "safety_note": "Abiotic herbicide drift/phytotoxicity injury; do NOT prescribe fungicides or antibiotics."
+    },
+    "Cotton___Leaf_Hopper_Jassids": {
+      "index": 4,
+      "crop": "Cotton",
+      "display_name": "Cotton Leaf Hopper Jassids",
+      "original_folder": "Leaf Hopper Jassids",
+      "condition_category": "insect_pest_damage",
+      "is_infectious": false,
+      "safety_note": "Sucking pest injury caused by cotton leafhoppers/jassids; scout pest population against ETL before control."
+    },
+    "Cotton___Leaf_Redding": {
+      "index": 5,
+      "crop": "Cotton",
+      "display_name": "Cotton Leaf Redding",
+      "original_folder": "Leaf Redding",
+      "condition_category": "physiological_condition",
+      "is_infectious": false,
+      "safety_note": "Physiological leaf reddening (commonly nutrient/magnesium/waterlogging/jassid stress); requires field diagnosis rather than blind antimicrobial sprays."
+    },
+    "Cotton___Leaf_Variegation": {
+      "index": 6,
+      "crop": "Cotton",
+      "display_name": "Cotton Leaf Variegation",
+      "original_folder": "Leaf Variegation",
+      "condition_category": "variegation_condition",
+      "is_infectious": false,
+      "safety_note": "Leaf variegation pattern (genetic, chlorophyll/physiological, or stress-associated); do NOT assume infectious bacterial/fungal spread without KVK verification."
+    }
+  }
+}

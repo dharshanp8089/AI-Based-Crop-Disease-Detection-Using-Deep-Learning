@@ -1,0 +1,56 @@
+{
+  "crop": "Rice",
+  "dataset_doi": "10.17632/kx9rx8p2mz.1",
+  "backbone": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "num_classes": 4,
+  "batch_size": 32,
+  "epochs_head_configured": 8,
+  "epochs_finetune_configured": 6,
+  "head_epochs_ran": 6,
+  "total_epochs_ran": 12,
+  "learning_rate_head": 0.001,
+  "learning_rate_finetune": 3e-05,
+  "fine_tune_at_layer": 130,
+  "checkpoint_monitor": "val_loss",
+  "random_seed": 42,
+  "class_weighted": true,
+  "class_weights": {
+    "0": 1.0221774193548387,
+    "1": 1.0389344262295082,
+    "2": 1.4403409090909092,
+    "3": 0.7326589595375722
+  },
+  "training_only_augmentation": true,
+  "condition_categories": {
+    "Rice___Bacterial_Leaf_Blight": "infectious_bacterial",
+    "Rice___Brown_Spot": "infectious_fungal",
+    "Rice___Healthy_Leaf": "healthy",
+    "Rice___Tungro_Virus": "infectious_viral"
+  },
+  "blur_investigation": {
+    "audited_at": "2026-12-18 19:15:55",
+    "raw_blur_warnings_including_removed_duplicates": 389,
+    "clean_images_total": 1451,
+    "blurry_flagged_in_clean_split": 330,
+    "flagged_with_sharp_tile_max_ge_35": 210,
+    "flagged_by_class": {
+      "Brown Spot": 142,
+      "Bacterial Leaf Blight": 117,
+      "Tungro Virus": 67,
+      "Healthy Leaf": 4
+    },
+    "flagged_full_lap_median": 18.38,
+    "flagged_center_lap_median": 19.3,
+    "flagged_tile_max_lap_median": 45.63,
+    "unusable_images_removed": 0,
+    "splits_modified": false,
+    "conclusion": "Visual and tile-sharpness inspection of the lowest Laplacian-variance Rice images confirmed genuine in-field leaf symptoms with out-of-focus background bokeh rather than corrupted or unreadable images. Zero clean images were removed; the exact 1,014 / 218 / 219 leakage-safe splits were preserved."
+  },
+  "model_path": "models/crop_models/rice_mobilenetv2.keras",
+  "trained_at": "2026-12-18 19:40:04"
+}

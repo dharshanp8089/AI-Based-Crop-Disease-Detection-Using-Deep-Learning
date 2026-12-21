@@ -1,0 +1,46 @@
+{
+  "crop": "Cotton",
+  "dataset_doi": "10.17632/b3jy2p6k8w.2",
+  "backbone": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "normalization_mode": "rescale_0_1",
+  "num_classes": 7,
+  "batch_size": 32,
+  "epochs_head_configured": 8,
+  "epochs_finetune_configured": 6,
+  "head_epochs_ran": 8,
+  "total_epochs_ran": 14,
+  "learning_rate_head": 0.001,
+  "learning_rate_finetune": 3e-05,
+  "fine_tune_at_layer": 130,
+  "checkpoint_monitor": "val_loss",
+  "random_seed": 42,
+  "class_weighted": true,
+  "class_weights": {
+    "0": 1.2179591836734693,
+    "1": 0.7034417727487035,
+    "2": 1.2041969330104922,
+    "3": 1.087463556851312,
+    "4": 1.3663003663003663,
+    "5": 0.5275813295615276,
+    "6": 2.631393298059965
+  },
+  "training_only_augmentation": true,
+  "total_parameters": 2592839,
+  "model_size_mb": 23.3,
+  "condition_categories": {
+    "Cotton___Bacterial_Blight": "infectious_bacterial",
+    "Cotton___Curl_Virus": "infectious_viral",
+    "Cotton___Healthy_Leaf": "healthy",
+    "Cotton___Herbicide_Growth_Damage": "abiotic_chemical_injury",
+    "Cotton___Leaf_Hopper_Jassids": "insect_pest_damage",
+    "Cotton___Leaf_Redding": "physiological_condition",
+    "Cotton___Leaf_Variegation": "variegation_condition"
+  },
+  "model_path": "models/crop_models/cotton_mobilenetv2.keras",
+  "trained_at": "2026-12-18 20:52:27"
+}

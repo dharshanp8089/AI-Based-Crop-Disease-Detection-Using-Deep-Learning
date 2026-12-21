@@ -1,0 +1,21 @@
+{
+  "title": "RiceLeafBD: A Real-Field Image Dataset for Rice Leaf Disease Detection and Classification in Bangladesh",
+  "doi": "10.17632/kx9rx8p2mz.1",
+  "repository_url": "https://data.mendeley.com/datasets/kx9rx8p2mz/1",
+  "authors": [
+    "Sadia Afrin Rimi",
+    "Md Jalal Uddin Chowdhury"
+  ],
+  "licence_short_name": "CC BY 4.0",
+  "licence_full_name": "Creative Commons Attribution 4.0 International",
+  "licence_url": "http://creativecommons.org/licenses/by/4.0",
+  "downloaded_at": "2026-12-18 18:53:48",
+  "archive_selected": "Original Images.zip",
+  "archive_size_mb": 474.84,
+  "other_root_files_present": [
+    {
+      "filename": "Original Images.zip",
+      "size_bytes": 497906237
+    }
+  ]
+}

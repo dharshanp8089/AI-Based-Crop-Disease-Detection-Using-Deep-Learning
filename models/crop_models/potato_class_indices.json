@@ -1,0 +1,30 @@
+{
+  "num_classes": 3,
+  "class_to_index": {
+    "Potato___Early_blight": 0,
+    "Potato___Late_blight": 1,
+    "Potato___healthy": 2
+  },
+  "index_to_class": {
+    "0": "Potato___Early_blight",
+    "1": "Potato___Late_blight",
+    "2": "Potato___healthy"
+  },
+  "class_details": {
+    "Potato___Early_blight": {
+      "index": 0,
+      "crop": "Potato",
+      "display_name": "Potato Early blight"
+    },
+    "Potato___Late_blight": {
+      "index": 1,
+      "crop": "Potato",
+      "display_name": "Potato Late blight"
+    },
+    "Potato___healthy": {
+      "index": 2,
+      "crop": "Potato",
+      "display_name": "Potato healthy"
+    }
+  }
+}

@@ -355,12 +355,16 @@ def _stratified_group_train_val_test_split(
 # ---------------------------------------------------------------------------
 # Dataset Discovery, Summary & Manifest Generation
 # ---------------------------------------------------------------------------
-def discover_class_folders(raw_dir: Path | None = None) -> list[Path]:
+def discover_class_folders(
+    raw_dir: Path | None = None,
+    active_crops: tuple[str, ...] | None = None,
+) -> list[Path]:
     """
-    Automatically discover valid crop class folders inside dataset/raw/
-    matching config.ACTIVE_CROPS.
+    Automatically discover valid crop class folders inside the raw dataset directory
+    matching `active_crops` (defaults to `config.ACTIVE_CROPS`).
     """
     source_dir = raw_dir or config.RAW_DATASET_DIR
+    crops = active_crops or config.ACTIVE_CROPS
     if not source_dir.exists():
         raise FileNotFoundError(
             f"Raw dataset directory not found: {source_dir}. "
@@ -370,24 +374,40 @@ def discover_class_folders(raw_dir: Path | None = None) -> list[Path]:
     folders = [
         p
         for p in sorted(source_dir.iterdir())
-        if p.is_dir() and any(p.name.startswith(f"{crop}___") for crop in config.ACTIVE_CROPS)
+        if p.is_dir() and any(p.name.startswith(f"{crop}___") for crop in crops)
     ]
     if not folders:
         raise FileNotFoundError(
-            f"No folders matching {config.ACTIVE_CROPS} found in {source_dir}. "
+            f"No folders matching {crops} found in {source_dir}. "
             "Run `python -m src.data_preprocessing --download`."
         )
     return folders
 
 
-def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
+def prepare_dataset(
+    raw_dir: Path | None = None,
+    active_crops: tuple[str, ...] | None = None,
+    manifest_path: Path | None = None,
+    summary_path: Path | None = None,
+    class_indices_path: Path | None = None,
+    preprocessing_config_path: Path | None = None,
+) -> dict[str, Any]:
     """
-    Inspect dataset/raw/, validate images, remove exact duplicates, cluster
+    Inspect raw dataset directory, validate images, remove exact duplicates, cluster
     near-duplicates, create leakage-free splits, and save manifests + configs.
     """
     config.ensure_directories()
+    crops = active_crops or config.ACTIVE_CROPS
     source_dir = raw_dir or config.RAW_DATASET_DIR
-    class_folders = discover_class_folders(source_dir)
+    out_manifest = manifest_path or config.SPLITS_MANIFEST_PATH
+    out_summary = summary_path or config.DATASET_SUMMARY_PATH
+    out_class_indices = class_indices_path or config.CLASS_INDICES_PATH
+    out_prep_cfg = preprocessing_config_path or config.PREPROCESSING_CONFIG_PATH
+
+    for p in (out_manifest, out_summary, out_class_indices, out_prep_cfg):
+        p.parent.mkdir(parents=True, exist_ok=True)
+
+    class_folders = discover_class_folders(source_dir, active_crops=crops)
 
     raw_counts: dict[str, int] = {}
     corrupt_files: list[str] = []
@@ -458,7 +478,7 @@ def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
     df_out = df[
         ["filepath", "raw_label", "class_index", "crop", "disease_name", "split", "group_id", "sha256"]
     ]
-    df_out.to_csv(config.SPLITS_MANIFEST_PATH, index=False)
+    df_out.to_csv(out_manifest, index=False)
 
     # Save class_indices.json preserving exact mapping for training & inference
     class_metadata: dict[str, Any] = {
@@ -476,7 +496,7 @@ def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
             "display_name": info.get("display_name", parsed_disease),
         }
 
-    config.CLASS_INDICES_PATH.write_text(
+    out_class_indices.write_text(
         json.dumps(class_metadata, indent=2), encoding="utf-8"
     )
 
@@ -500,7 +520,7 @@ def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
             "random_contrast_factor": 0.10,
         },
     }
-    config.PREPROCESSING_CONFIG_PATH.write_text(
+    out_prep_cfg.write_text(
         json.dumps(preprocessing_cfg, indent=2), encoding="utf-8"
     )
 
@@ -510,7 +530,7 @@ def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
         df_out.groupby(["raw_label", "split"]).size().unstack(fill_value=0).to_dict(orient="index")
     )
     summary: dict[str, Any] = {
-        "active_crops": list(config.ACTIVE_CROPS),
+        "active_crops": list(crops),
         "num_classes": len(class_names),
         "total_raw_files_scanned": sum(raw_counts.values()),
         "corrupt_images_removed": len(corrupt_files),
@@ -527,7 +547,7 @@ def prepare_dataset(raw_dir: Path | None = None) -> dict[str, Any]:
         "corrupt_file_samples": corrupt_files[:20],
         "exact_duplicate_samples": exact_duplicates[:20],
     }
-    config.DATASET_SUMMARY_PATH.write_text(
+    out_summary.write_text(
         json.dumps(summary, indent=2), encoding="utf-8"
     )
 

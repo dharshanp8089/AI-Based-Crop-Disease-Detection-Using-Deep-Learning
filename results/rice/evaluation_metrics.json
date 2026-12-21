@@ -1,0 +1,54 @@
+{
+  "crop": "Rice",
+  "evaluated_at": "2026-12-18 19:40:17",
+  "val_samples": 218,
+  "test_samples": 219,
+  "validation_accuracy": 0.8853210806846619,
+  "validation_loss": 0.30437716841697693,
+  "test_accuracy": 0.8584474885844748,
+  "test_loss": 0.3799110949039459,
+  "precision_macro": 0.862406015037594,
+  "recall_macro": 0.8614878532952018,
+  "f1_macro": 0.8613022426095821,
+  "precision_weighted": 0.8604313294652155,
+  "recall_weighted": 0.8584474885844748,
+  "f1_weighted": 0.858793630881101,
+  "confusion_matrix": [
+    [
+      43,
+      5,
+      2,
+      4
+    ],
+    [
+      0,
+      50,
+      0,
+      3
+    ],
+    [
+      4,
+      0,
+      33,
+      1
+    ],
+    [
+      10,
+      1,
+      1,
+      62
+    ]
+  ],
+  "class_labels": [
+    "Rice Bacterial Leaf Blight",
+    "Rice Brown Spot",
+    "Rice Healthy Leaf",
+    "Rice Tungro Virus"
+  ],
+  "condition_categories": {
+    "Rice___Bacterial_Leaf_Blight": "infectious_bacterial",
+    "Rice___Brown_Spot": "infectious_fungal",
+    "Rice___Healthy_Leaf": "healthy",
+    "Rice___Tungro_Virus": "infectious_viral"
+  }
+}

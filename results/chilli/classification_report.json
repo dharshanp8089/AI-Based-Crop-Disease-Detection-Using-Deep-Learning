@@ -1,0 +1,51 @@
+{
+  "Chilli Bacterial Spot": {
+    "precision": 0.9130434782608695,
+    "recall": 0.9130434782608695,
+    "f1-score": 0.9130434782608695,
+    "support": 23.0
+  },
+  "Chilli Cercospora Leaf Spot": {
+    "precision": 1.0,
+    "recall": 0.8148148148148148,
+    "f1-score": 0.8979591836734694,
+    "support": 27.0
+  },
+  "Chilli Curl Virus": {
+    "precision": 0.9552238805970149,
+    "recall": 1.0,
+    "f1-score": 0.9770992366412213,
+    "support": 64.0
+  },
+  "Chilli Healthy Leaf": {
+    "precision": 0.9855072463768116,
+    "recall": 0.9855072463768116,
+    "f1-score": 0.9855072463768116,
+    "support": 69.0
+  },
+  "Chilli Nutrition Deficiency": {
+    "precision": 0.9714285714285714,
+    "recall": 1.0,
+    "f1-score": 0.9855072463768116,
+    "support": 68.0
+  },
+  "Chilli White spot": {
+    "precision": 0.9642857142857143,
+    "recall": 0.9642857142857143,
+    "f1-score": 0.9642857142857143,
+    "support": 28.0
+  },
+  "accuracy": 0.967741935483871,
+  "macro avg": {
+    "precision": 0.9649148151581636,
+    "recall": 0.9462752089563683,
+    "f1-score": 0.9539003509358164,
+    "support": 279.0
+  },
+  "weighted avg": {
+    "precision": 0.9684282122414044,
+    "recall": 0.967741935483871,
+    "f1-score": 0.9670026589886919,
+    "support": 279.0
+  }
+}

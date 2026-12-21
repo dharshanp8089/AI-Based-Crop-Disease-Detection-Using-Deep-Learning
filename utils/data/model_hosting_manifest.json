@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "recommended_host": "huggingface_hub",
+  "recommended_repo_id": "pdhar8089/agriscan-ai-models",
+  "recommended_repo_name": "agriscan-ai-models",
+  "repo_visibility": "private",
+  "pinned_revision": "414ab8242498f90b62d6ad1c79cffe2b188f9370",
+  "host_repo_env_var": "HF_MODEL_REPO_ID",
+  "host_revision_env_var": "HF_MODEL_REVISION",
+  "cache_dir_env_var": "AGRISCAN_MODEL_CACHE_DIR",
+  "base_url_env_var": "AGRISCAN_MODEL_BASE_URL",
+  "auth_token_env_var": "HF_TOKEN",
+  "requires_auth_for_remote": true,
+  "require_pinned_revision_for_prod": true,
+  "default_cache_subdir": "agriscan_ai/models",
+  "models": {
+    "Tomato": {
+      "crop_name": "Tomato",
+      "model_version": "tomato-mnv2-v1.0.0",
+      "architecture": "MobileNetV2",
+      "num_classes": 10,
+      "local_path": "models/crop_disease_mobilenetv2.keras",
+      "remote_filename": "crop_disease_mobilenetv2.keras",
+      "class_indices_path": "models/class_indices.json",
+      "model_config_path": "models/model_config.json",
+      "file_size_bytes": 28379762,
+      "sha256": "9185a8fb7245f10107f603ab34b026393ba55859b49a5242337cbe7107aa24b6"
+    },
+    "Potato": {
+      "crop_name": "Potato",
+      "model_version": "potato-mnv2-v1.0.0",
+      "architecture": "MobileNetV2",
+      "num_classes": 3,
+      "local_path": "models/crop_models/potato_mobilenetv2.keras",
+      "remote_filename": "potato_mobilenetv2.keras",
+      "class_indices_path": "models/crop_models/potato_class_indices.json",
+      "model_config_path": "models/crop_models/potato_model_config.json",
+      "file_size_bytes": 13627752,
+      "sha256": "6e5ac10d207e29922c92a22f0121d919ca3723c7825362aaf0aaf01b034027e5"
+    },
+    "Chilli": {
+      "crop_name": "Chilli",
+      "model_version": "chilli-mnv2-v1.0.0",
+      "architecture": "MobileNetV2",
+      "num_classes": 6,
+      "local_path": "models/crop_models/chilli_mobilenetv2.keras",
+      "remote_filename": "chilli_mobilenetv2.keras",
+      "class_indices_path": "models/crop_models/chilli_class_indices.json",
+      "model_config_path": "models/crop_models/chilli_model_config.json",
+      "file_size_bytes": 28367425,
+      "sha256": "bd2041f39a16ec76d737abfe86f1b1c479c0e56f0ce8b26dee92714c2b33f398"
+    },
+    "Rice": {
+      "crop_name": "Rice",
+      "model_version": "rice-mnv2-v1.0.0",
+      "architecture": "MobileNetV2",
+      "num_classes": 4,
+      "local_path": "models/crop_models/rice_mobilenetv2.keras",
+      "remote_filename": "rice_mobilenetv2.keras",
+      "class_indices_path": "models/crop_models/rice_class_indices.json",
+      "model_config_path": "models/crop_models/rice_model_config.json",
+      "file_size_bytes": 13630836,
+      "sha256": "e07e2f658fa002b431e1a8afa7412910ea32602024effb3e0189ce106bea5427"
+    },
+    "Cotton": {
+      "crop_name": "Cotton",
+      "model_version": "cotton-mnv2-v1.0.0",
+      "architecture": "MobileNetV2",
+      "num_classes": 7,
+      "local_path": "models/crop_models/cotton_mobilenetv2.keras",
+      "remote_filename": "cotton_mobilenetv2.keras",
+      "class_indices_path": "models/crop_models/cotton_class_indices.json",
+      "model_config_path": "models/crop_models/cotton_model_config.json",
+      "file_size_bytes": 24433930,
+      "sha256": "2aaf5fc4bc40c6b79f4e18a0e55e70dc27f09531b3d5254fa65dc954eba8f06a"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "samples": [
+    {
+      "actual_raw_label": "Cotton___Bacterial_Blight",
+      "predicted_raw_label": "Cotton___Bacterial_Blight",
+      "condition_category": "infectious_bacterial",
+      "confidence": 0.9999,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00021.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Bacterial_Blight",
+      "predicted_raw_label": "Cotton___Bacterial_Blight",
+      "condition_category": "infectious_bacterial",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00028.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Curl_Virus",
+      "predicted_raw_label": "Cotton___Curl_Virus",
+      "condition_category": "infectious_viral",
+      "confidence": 0.8759,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Curl Virus/CV00005.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Curl_Virus",
+      "predicted_raw_label": "Cotton___Curl_Virus",
+      "condition_category": "infectious_viral",
+      "confidence": 0.9802,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Curl Virus/CV00006.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Healthy_Leaf",
+      "predicted_raw_label": "Cotton___Healthy_Leaf",
+      "condition_category": "healthy",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Healthy Leaf/HL00014.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Healthy_Leaf",
+      "predicted_raw_label": "Cotton___Healthy_Leaf",
+      "condition_category": "healthy",
+      "confidence": 0.9996,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Healthy Leaf/HL00024.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Herbicide_Growth_Damage",
+      "predicted_raw_label": "Cotton___Herbicide_Growth_Damage",
+      "condition_category": "abiotic_chemical_injury",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Herbicide Growth Damage/HGD00006.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Herbicide_Growth_Damage",
+      "predicted_raw_label": "Cotton___Herbicide_Growth_Damage",
+      "condition_category": "abiotic_chemical_injury",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Herbicide Growth Damage/HGD00009.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Hopper_Jassids",
+      "predicted_raw_label": "Cotton___Leaf_Hopper_Jassids",
+      "condition_category": "insect_pest_damage",
+      "confidence": 0.9973,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Hopper Jassids/LHJ00001.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Hopper_Jassids",
+      "predicted_raw_label": "Cotton___Leaf_Hopper_Jassids",
+      "condition_category": "insect_pest_damage",
+      "confidence": 0.8284,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Hopper Jassids/LHJ00010.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Redding",
+      "predicted_raw_label": "Cotton___Leaf_Redding",
+      "condition_category": "physiological_condition",
+      "confidence": 0.7109,
+      "confidence_tier": "moderate",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Redding/LR00023.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Redding",
+      "predicted_raw_label": "Cotton___Leaf_Redding",
+      "condition_category": "physiological_condition",
+      "confidence": 0.9989,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Redding/LR00029.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Variegation",
+      "predicted_raw_label": "Cotton___Leaf_Variegation",
+      "condition_category": "variegation_condition",
+      "confidence": 0.9999,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Variegation/LV00003.jpg"
+    },
+    {
+      "actual_raw_label": "Cotton___Leaf_Variegation",
+      "predicted_raw_label": "Cotton___Leaf_Variegation",
+      "condition_category": "variegation_condition",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "correct": true,
+      "filepath": "dataset/cotton_raw/Original Dataset/Leaf Variegation/LV00010.jpg"
+    }
+  ],
+  "total": 14,
+  "matched": 14
+}

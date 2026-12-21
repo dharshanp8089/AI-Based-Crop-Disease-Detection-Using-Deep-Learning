@@ -1,0 +1,22 @@
+{
+  "blurry_warnings_count": 389,
+  "blurry_samples": [
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/306768571_5705896816098704_5324870073207477777_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/308023277_813205076492610_8884314140399816635_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/308400042_1457149698084155_2460803779325392734_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309927186_1142612546377118_9049401921745677073_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309944835_403163421908295_9126692865745592080_n (1).jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309944835_403163421908295_9126692865745592080_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309949841_5556370191117231_3092019620081404905_n (1).jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/309949841_5556370191117231_3092019620081404905_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310006532_887017432263227_516046070358667000_n (1).jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310068205_3277307199265837_3560960330579466291_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310068205_818588019449923_3913899021171820655_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310068882_691272839033182_5139952364170529372_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310071915_444203177660926_6518706998211739864_n (1).jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310071915_444203177660926_6518706998211739864_n.jpg",
+    "dataset/rice_raw/Original Images/Bacterial Leaf Blight/310073971_435370668776339_6035196133024949050_n.jpg"
+  ],
+  "corrupt_samples": [],
+  "blank_samples": []
+}

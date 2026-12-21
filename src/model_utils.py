@@ -79,14 +79,20 @@ def build_mobilenetv2_model(
     return model, base_model
 
 
-def load_trained_model(model_path: Path | None = None):
-    """Load the saved Keras .keras model cleanly, raising ModelNotFoundError if absent."""
+def load_trained_model(
+    model_path: Path | None = None,
+    crop_name: str | None = None,
+):
+    """Load the saved Keras .keras model cleanly, downloading on demand if configured."""
     import tensorflow as tf
 
+    from src.model_downloader import resolve_model_path_for_load
+
     target = Path(model_path) if model_path is not None else config.BEST_MODEL_PATH
-    if not target.exists():
+    resolved_target = resolve_model_path_for_load(target, crop_name=crop_name)
+    if resolved_target is None or not resolved_target.exists():
         raise ModelNotFoundError(
             f"Trained model file not found at {target}. "
-            "Train the model first using `python -m src.train_model`."
+            "Train the model first using `python -m src.train_model` or configure model hosting."
         )
-    return tf.keras.models.load_model(target)
+    return tf.keras.models.load_model(resolved_target)

@@ -1,0 +1,26 @@
+{
+  "crop": "Potato",
+  "backbone": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "num_classes": 3,
+  "batch_size": 32,
+  "epochs_head_configured": 8,
+  "epochs_finetune_configured": 4,
+  "head_epochs_ran": 8,
+  "total_epochs_ran": 12,
+  "learning_rate_head": 0.001,
+  "learning_rate_finetune": 0.0001,
+  "random_seed": 42,
+  "class_weighted": true,
+  "class_weights": {
+    "0": 0.7161904761904762,
+    "1": 0.7161904761904762,
+    "2": 4.82051282051282
+  },
+  "model_path": "models/crop_models/potato_mobilenetv2.keras",
+  "trained_at": "2026-12-18 17:10:49"
+}

@@ -1,0 +1,22 @@
+{
+  "blurry_warnings_count": 182,
+  "blurry_samples": [
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00012.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00014.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00018.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00019.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00020.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00021.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00024.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00031.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00034.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00081.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00086.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00090.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00097.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00144.jpg",
+    "dataset/cotton_raw/Original Dataset/Bacterial Blight/BBC00171.jpg"
+  ],
+  "corrupt_samples": [],
+  "blank_samples": []
+}

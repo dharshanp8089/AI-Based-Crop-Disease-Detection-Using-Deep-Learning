@@ -1,0 +1,13 @@
+{
+  "blurry_warnings_count": 6,
+  "blurry_samples": [
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Cercospora Leaf Spot\\Cercospora Leaf Spot00131.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Healthy Leaf\\Healthy Leaf00127.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Healthy Leaf\\Healthy Leaf00139.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Nutrition Deficiency\\Nutrition Deficiency00001.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Nutrition Deficiency\\Nutrition Deficiency00346.JPG",
+    "dataset\\chilli_raw\\Chili Leaf Disease Original Dataset\\Nutrition Deficiency\\Nutrition Deficiency00407.JPG"
+  ],
+  "corrupt_samples": [],
+  "blank_samples": []
+}

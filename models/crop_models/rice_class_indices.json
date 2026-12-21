@@ -1,0 +1,47 @@
+{
+  "num_classes": 4,
+  "class_to_index": {
+    "Rice___Bacterial_Leaf_Blight": 0,
+    "Rice___Brown_Spot": 1,
+    "Rice___Healthy_Leaf": 2,
+    "Rice___Tungro_Virus": 3
+  },
+  "index_to_class": {
+    "0": "Rice___Bacterial_Leaf_Blight",
+    "1": "Rice___Brown_Spot",
+    "2": "Rice___Healthy_Leaf",
+    "3": "Rice___Tungro_Virus"
+  },
+  "class_details": {
+    "Rice___Bacterial_Leaf_Blight": {
+      "index": 0,
+      "crop": "Rice",
+      "display_name": "Rice Bacterial Leaf Blight",
+      "original_folder": "Bacterial Leaf Blight",
+      "condition_category": "infectious_bacterial"
+    },
+    "Rice___Brown_Spot": {
+      "index": 1,
+      "crop": "Rice",
+      "display_name": "Rice Brown Spot",
+      "original_folder": "Brown Spot",
+      "condition_category": "infectious_fungal"
+    },
+    "Rice___Healthy_Leaf": {
+      "index": 2,
+      "crop": "Rice",
+      "display_name": "Rice Healthy Leaf",
+      "original_folder": "Healthy Leaf",
+      "condition_category": "healthy"
+    },
+    "Rice___Tungro_Virus": {
+      "index": 3,
+      "crop": "Rice",
+      "display_name": "Rice Tungro Virus",
+      "original_folder": "Tungro Virus",
+      "condition_category": "infectious_viral",
+      "viral_direct_chemical_cure": false,
+      "viral_note": "Rice Tungro Virus has no direct chemical cure; management relies on certified seed, resistant varieties, roguing infected hills, and green leafhopper vector control."
+    }
+  }
+}
